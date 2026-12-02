@@ -2,7 +2,7 @@
 
 Portfólio pessoal desenvolvido em HTML5, CSS3 e JavaScript puro (sem dependências de build) apresentando projetos Full Stack, stack técnica, trajetória profissional e contato direto.
 
-**Acesse online:** [portifolio-teylonkkjk.vercel.app](https://portifolio-teylonkkjk.vercel.app)
+**Acesse online:** [portifolio-sigma-khaki.vercel.app](https://portifolio-sigma-khaki.vercel.app)
 
 ---
 
