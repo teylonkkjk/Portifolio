@@ -3,11 +3,27 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Teylon Oliveira — Desenvolvedor Full Stack</title>
+  <title>Teylon Oliveira — Desenvolvedor Full Stack &amp; Mobile iOS</title>
   <meta
     name="description"
     content="Portfólio de Teylon Oliveira. Desenvolvimento Full Stack &amp; Mobile iOS com Python, Django, TypeScript, Next.js, React, Capacitor, Swift, PostgreSQL, SQLite e IA local."
   />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://portifolio-teylonkkjk.vercel.app/" />
+  <meta property="og:title" content="Teylon Oliveira — Full Stack &amp; Mobile iOS" />
+  <meta
+    property="og:description"
+    content="Python &amp; Django · TypeScript &amp; Next.js · React &amp; Swift iOS · Ollama &amp; n8n. 10 projetos, Case Studies e CV em PT/EN."
+  />
+  <meta property="og:image" content="https://portifolio-teylonkkjk.vercel.app/og-card.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Teylon Oliveira — Full Stack &amp; Mobile iOS" />
+  <meta
+    name="twitter:description"
+    content="Python &amp; Django · TypeScript &amp; Next.js · React &amp; Swift iOS · Ollama &amp; n8n."
+  />
+  <meta name="twitter:image" content="https://portifolio-teylonkkjk.vercel.app/og-card.png" />
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -942,6 +958,361 @@
       }
     }
 
+    /* Novos componentes (Showcase, Mockups, Busca, Modais) */
+    .btn-active-cv {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+
+    .proj-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .proj-search-wrap {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex: 1;
+      min-width: 240px;
+    }
+
+    .proj-search {
+      width: 100%;
+      max-width: 380px;
+      height: 34px;
+      padding: 0 12px;
+      border-radius: 4px;
+      border: 1px solid var(--line);
+      background: var(--surface);
+      color: var(--ink);
+      font-size: 12.5px;
+      outline: none;
+      transition: border-color 0.15s ease;
+    }
+
+    .proj-search:focus {
+      border-color: var(--accent);
+    }
+
+    .active-tag-chip {
+      display: none;
+      align-items: center;
+      gap: 6px;
+      height: 28px;
+      padding: 0 10px;
+      border-radius: 4px;
+      border: 1px solid var(--accent);
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 11.5px;
+      font-weight: 600;
+    }
+
+    .flagship-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin-bottom: 12px;
+    }
+
+    .flagship-tab {
+      font-size: 11.5px;
+      padding: 6px 12px;
+      border-radius: 4px;
+      border: 1px solid var(--line);
+      background: var(--surface);
+      color: var(--ink-2);
+      transition: all 0.15s ease;
+    }
+
+    .flagship-tab.active,
+    .flagship-tab:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .tag-btn {
+      cursor: pointer;
+      transition: border-color 0.15s ease, color 0.15s ease, background 0.15s ease;
+    }
+
+    .tag-btn:hover,
+    .tag-btn.active {
+      border-color: var(--accent);
+      color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    .proj-links-group {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .proj-gh-meta {
+      font-size: 10.5px;
+      color: var(--ink-3);
+      margin-top: 8px;
+      display: block;
+    }
+
+    .proj-empty {
+      display: none;
+      padding: 28px;
+      text-align: center;
+      border: 1px dashed var(--line-strong);
+      border-radius: 4px;
+      color: var(--ink-3);
+      font-size: 13px;
+      margin-top: 12px;
+    }
+
+    /* Device Mockups */
+    .mockup-frame {
+      border: 1px solid var(--line);
+      border-radius: 6px;
+      background: var(--bg);
+      padding: 12px;
+      font-family: "JetBrains Mono", monospace;
+    }
+
+    .mockup-phone {
+      border-radius: 12px;
+      border-color: var(--line-strong);
+    }
+
+    .mk-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 10px;
+      color: var(--ink-3);
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 6px;
+      margin-bottom: 8px;
+    }
+
+    .mk-dot {
+      color: var(--accent);
+      font-weight: 600;
+    }
+
+    .mk-stat-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-bottom: 8px;
+    }
+
+    .mk-stat {
+      border: 1px solid var(--line);
+      background: var(--surface);
+      border-radius: 4px;
+      padding: 6px 8px;
+    }
+
+    .mk-stat small {
+      display: block;
+      font-size: 9px;
+      color: var(--ink-3);
+    }
+
+    .mk-stat strong {
+      font-size: 11.5px;
+      color: var(--ink);
+    }
+
+    .mk-bars {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+    }
+
+    .mk-bar {
+      height: 5px;
+      border-radius: 99px;
+      background: var(--line);
+      overflow: hidden;
+    }
+
+    .mk-bar span {
+      display: block;
+      height: 100%;
+      background: var(--accent);
+    }
+
+    .mk-term {
+      font-size: 10.5px;
+      line-height: 1.5;
+      color: var(--ink);
+      margin-bottom: 8px;
+    }
+
+    .mk-prompt { color: var(--accent); font-weight: 600; }
+    .mk-dim { color: var(--ink-3); font-size: 10px; }
+
+    .mk-dock {
+      display: flex;
+      justify-content: space-around;
+      padding: 4px 6px;
+      border-radius: 6px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      font-size: 11px;
+    }
+
+    /* Seção Agora (/now) */
+    .now-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 16px;
+    }
+
+    .now-card {
+      border: 1px solid var(--line);
+      background: var(--surface);
+      border-radius: 4px;
+      padding: 20px;
+    }
+
+    .now-card h3 {
+      font-size: 15px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .now-card p {
+      font-size: 13.5px;
+      color: var(--ink-2);
+    }
+
+    /* Modais Case Study & Mini Terminal */
+    .rich-dialog {
+      width: 100%;
+      max-width: 720px;
+      max-height: 84vh;
+      overflow-y: auto;
+      background: var(--surface);
+      border: 1px solid var(--line-strong);
+      border-radius: 6px;
+      padding: 24px;
+      animation: fadeSlide 0.16s ease;
+    }
+
+    .rich-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 16px;
+      padding-bottom: 12px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .rich-kicker {
+      font-size: 11px;
+      color: var(--accent);
+      font-weight: 600;
+      margin-bottom: 4px;
+    }
+
+    .cs-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 18px;
+    }
+
+    .cs-block { margin-bottom: 12px; }
+    .cs-block h4 { font-size: 12px; text-transform: uppercase; color: var(--ink-3); margin-bottom: 4px; }
+    .cs-block p, .cs-block li { font-size: 13.5px; color: var(--ink-2); }
+    .cs-block ul { margin-left: 16px; display: flex; flex-direction: column; gap: 4px; }
+
+    .term-dialog {
+      width: 100%;
+      max-width: 680px;
+      background: #0b0b0d;
+      color: #e4e4e7;
+      border: 1px solid #27272a;
+      border-radius: 6px;
+      overflow: hidden;
+      font-family: "JetBrains Mono", monospace;
+    }
+
+    .term-topbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 14px;
+      background: #141418;
+      border-bottom: 1px solid #27272a;
+      font-size: 12px;
+    }
+
+    .term-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding: 8px 14px;
+      border-bottom: 1px solid #1f1f24;
+      background: #101013;
+    }
+
+    .term-chip {
+      font-size: 11px;
+      padding: 2px 8px;
+      border-radius: 3px;
+      border: 1px solid #27272a;
+      color: #a1a1aa;
+      background: #18181b;
+    }
+
+    .term-chip:hover { color: #ff5500; border-color: #ff5500; }
+
+    .term-output {
+      height: 260px;
+      overflow-y: auto;
+      padding: 12px 14px;
+      font-size: 12.5px;
+      line-height: 1.55;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .term-prompt { color: #ff5500; font-weight: 600; }
+    .term-accent { color: #ff8c42; text-decoration: underline; }
+    .term-pre { margin: 4px 0; color: #d4d4d8; font-size: 11.5px; line-height: 1.4; }
+
+    .term-input-row {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 14px;
+      border-top: 1px solid #27272a;
+      background: #111114;
+      font-size: 12.5px;
+    }
+
+    .term-input {
+      flex: 1;
+      background: transparent;
+      border: none;
+      color: #f4f4f5;
+      outline: none;
+      font-family: inherit;
+      font-size: 12.5px;
+    }
+
+    @media (max-width: 960px) {
+      .now-grid, .cs-grid { grid-template-columns: 1fr; }
+    }
+
     @media (prefers-reduced-motion: reduce) {
       .enter, .reveal, .proj-drawer, .cmd-dialog {
         animation: none !important;
@@ -962,16 +1333,24 @@
       </a>
 
       <nav class="nav-links mono" aria-label="Navegação principal">
-        <a href="#projetos" class="nav-link">01.projetos</a>
-        <a href="#stack" class="nav-link">02.stack</a>
-        <a href="#trajetoria" class="nav-link">03.trajetória</a>
-        <a href="#contato" class="nav-link">04.contato</a>
+        <a href="#projetos" class="nav-link" data-i18n="nav-projects">01.projetos</a>
+        <a href="#stack" class="nav-link" data-i18n="nav-stack">02.stack</a>
+        <a href="#agora" class="nav-link" data-i18n="nav-now">03.agora</a>
+        <a href="#trajetoria" class="nav-link" data-i18n="nav-traj">04.trajetória</a>
+        <a href="#contato" class="nav-link" data-i18n="nav-contact">05.contato</a>
       </nav>
 
       <div class="nav-right">
+        <button id="open-term" type="button" class="tool-btn mono" title="Abrir Terminal Interativo">
+          <span>&gt;_</span>
+          <span class="cmd-trigger-label" data-i18n="btn-term-label">terminal</span>
+        </button>
         <button id="open-cmd" type="button" class="tool-btn mono" title="Abrir menu rápido (Ctrl+K)">
           <span>⌘K</span>
-          <span class="cmd-trigger-label">atalhos</span>
+          <span class="cmd-trigger-label" data-i18n="btn-cmd-label">atalhos</span>
+        </button>
+        <button id="lang-toggle" type="button" class="tool-btn mono" aria-label="Alternar idioma PT/EN">
+          PT / en
         </button>
         <button id="theme-toggle" type="button" class="tool-btn mono" aria-label="Alternar tema">
           tema: escuro
@@ -992,25 +1371,31 @@
     <!-- Hero -->
     <section class="container hero">
       <div class="hero-meta mono enter e1">
-        <span><strong>Teylon Oliveira</strong> · Ciência da Computação (UNINASSAU)</span>
+        <span data-i18n-html="hero-edu"><strong>Teylon Oliveira</strong> · Ciência da Computação (UNINASSAU)</span>
         <span id="clock-label">Teresina, Piauí</span>
       </div>
 
       <div class="hero-grid">
         <div>
-          <h1 class="enter e2">
+          <h1 class="enter e2" data-i18n-html="hero-h1">
             Python no servidor.<br />
             Next.js na tela.<br />
             <span class="accent-mark">Dados no SQL.</span>
           </h1>
 
-          <p class="hero-desc enter e3">
+          <p class="hero-desc enter e3" data-i18n-html="hero-desc">
             Desenvolvo sistemas completos de ponta a ponta — de plataformas financeiras com cálculo fiscal da <strong>Receita Federal</strong> e aplicativos nativos para <strong>iOS com Capacitor e Swift</strong> até assistentes de voz com <strong>Ollama e Whisper</strong> rodando 100% offline.
           </p>
 
           <div class="hero-actions enter e4">
-            <a href="#projetos" class="btn btn-solid">
+            <a href="#projetos" class="btn btn-solid" data-i18n="hero-explore">
               Explorar projetos ↓
+            </a>
+            <a id="cv-pt-hero" href="./cv/Teylon-Oliveira-CV-PT.pdf" target="_blank" rel="noreferrer" class="btn btn-outline mono btn-active-cv" data-i18n="hero-cv-pt">
+              CV PT ↓
+            </a>
+            <a id="cv-en-hero" href="./cv/Teylon-Oliveira-CV-EN.pdf" target="_blank" rel="noreferrer" class="btn btn-outline mono" data-i18n="hero-cv-en">
+              CV EN ↓
             </a>
             <button id="copy-mail-btn" type="button" class="btn btn-outline mono">
               <span id="copy-mail-label">oteylon84@gmail.com</span>
@@ -1026,20 +1411,24 @@
 
         <aside class="spec-sheet mono enter e3" aria-label="Resumo técnico">
           <div class="spec-row">
-            <span class="spec-key">Back-end</span>
+            <span class="spec-key" data-i18n="spec-backend-k">Back-end</span>
             <span class="spec-val">Python · Django · DRF · Node.js</span>
           </div>
           <div class="spec-row">
-            <span class="spec-key">Front &amp; iOS</span>
+            <span class="spec-key" data-i18n-html="spec-front-k">Front &amp; iOS</span>
             <span class="spec-val">TypeScript · Next.js · React · Capacitor</span>
           </div>
           <div class="spec-row">
-            <span class="spec-key">Persistência</span>
+            <span class="spec-key" data-i18n="spec-db-k">Persistência</span>
             <span class="spec-val">PostgreSQL · SQLite · Prisma ORM</span>
           </div>
           <div class="spec-row">
-            <span class="spec-key">IA &amp; Dados</span>
+            <span class="spec-key" data-i18n-html="spec-ai-k">IA &amp; Dados</span>
             <span class="spec-val">Ollama · Whisper · ChromaDB</span>
+          </div>
+          <div class="spec-row" id="gh-stats-row">
+            <span class="spec-key" data-i18n="spec-gh-k">GitHub</span>
+            <span class="spec-val" id="gh-stats-val">github.com/teylonkkjk · open source</span>
           </div>
         </aside>
       </div>
@@ -1049,54 +1438,68 @@
     <section id="projetos" class="container section reveal">
       <div class="sec-header">
         <div>
-          <div class="sec-kicker mono">01 // Portfólio</div>
-          <h2 class="sec-title">Sistemas construídos e publicados</h2>
+          <div class="sec-kicker mono" data-i18n="proj-kicker">01 // Portfólio</div>
+          <h2 class="sec-title" data-i18n="proj-title">Sistemas construídos e publicados</h2>
         </div>
 
         <div class="filters mono" role="tablist" aria-label="Filtrar projetos">
-          <button type="button" class="filter-btn active" data-filter="all">Todos (10)</button>
-          <button type="button" class="filter-btn" data-filter="mobile">Mobile &amp; iOS (2)</button>
-          <button type="button" class="filter-btn" data-filter="web">Web &amp; Back-end (5)</button>
-          <button type="button" class="filter-btn" data-filter="ai">IA &amp; Automação (3)</button>
+          <button type="button" class="filter-btn active" data-filter="all" data-i18n="filter-all">Todos (10)</button>
+          <button type="button" class="filter-btn" data-filter="mobile" data-i18n-html="filter-mobile">Mobile &amp; iOS (2)</button>
+          <button type="button" class="filter-btn" data-filter="web" data-i18n-html="filter-web">Web &amp; Back-end (5)</button>
+          <button type="button" class="filter-btn" data-filter="ai" data-i18n-html="filter-ai">IA &amp; Automação (3)</button>
         </div>
       </div>
 
-      <!-- 01. Projeto Principal em Destaque -->
-      <article class="featured-box" data-cat="web">
+      <div class="proj-controls">
+        <div class="proj-search-wrap">
+          <input id="proj-search" type="search" class="proj-search mono" placeholder="Filtrar por nome, stack ou clique em qualquer tag..." autocomplete="off" />
+          <button id="active-tag-chip" type="button" class="active-tag-chip mono" title="Limpar filtro de tag"></button>
+        </div>
+        <div class="flagship-tabs mono" role="tablist" aria-label="Alternar destaque principal">
+          <button type="button" class="flagship-tab active" data-flagship="vertice">01.A · Vértice Finanças</button>
+          <button type="button" class="flagship-tab" data-flagship="ubuntu">01.B · Ubuntu 26.04 Mobile iOS</button>
+        </div>
+      </div>
+
+      <!-- 01. Projeto Principal em Destaque (Alternável) -->
+      <article id="featured-flagship" class="featured-box" data-cat="web">
         <div class="featured-main">
           <div>
-            <span class="featured-badge mono">01 · PROJETO PRINCIPAL</span>
+            <span class="featured-badge mono">01.A · PROJETO PRINCIPAL WEB</span>
             <h3>Vértice Finanças — Gestão Financeira &amp; Calculadora RTC</h3>
-            <p>
+            <p class="featured-desc">
               Aplicação full stack de gestão financeira pessoal e cálculo tributário desenvolvida em Next.js, TypeScript e Prisma. Reúne controle de contas bancárias, cartões sem dupla contagem de fatura, orçamentos com alertas, metas, plano de dívidas (Avalanche vs Bola de Neve), investimentos, relatórios em PDF/XLSX/CSV e integração com a API oficial da Reforma Tributária da Receita Federal (CBS, IBS e IS).
             </p>
           </div>
 
           <div class="proj-bottom">
             <div class="tag-row mono">
-              <span class="tag">nextjs</span>
-              <span class="tag">typescript</span>
-              <span class="tag">prisma</span>
-              <span class="tag">sqlite / postgres</span>
-              <span class="tag">vitest</span>
+              <button type="button" class="tag tag-btn" data-tag="nextjs">nextjs</button>
+              <button type="button" class="tag tag-btn" data-tag="typescript">typescript</button>
+              <button type="button" class="tag tag-btn" data-tag="prisma">prisma</button>
+              <button type="button" class="tag tag-btn" data-tag="sqlite / postgres">sqlite / postgres</button>
+              <button type="button" class="tag tag-btn" data-tag="vitest">vitest</button>
             </div>
-            <a href="https://github.com/teylonkkjk/vertice-financas" target="_blank" rel="noreferrer" class="repo-link mono">
-              github.com/teylonkkjk/vertice-financas <span>↗</span>
-            </a>
+            <div class="proj-links-group">
+              <button id="featured-case-btn" type="button" class="repo-link mono" data-case="vertice" data-i18n="btn-case-featured" style="color:var(--accent);">
+                Ver Case Study ↗
+              </button>
+              <a href="https://github.com/teylonkkjk/vertice-financas" target="_blank" rel="noreferrer" class="repo-link mono">
+                github.com/teylonkkjk/vertice-financas <span>↗</span>
+              </a>
+            </div>
           </div>
         </div>
 
         <div class="featured-aside">
+          <div id="featured-mockup"></div>
           <div>
-            <div class="aside-title mono">Decisões de Engenharia</div>
+            <div class="aside-title mono" data-i18n="aside-eng">Decisões de Engenharia</div>
             <ul class="arch-list">
               <li><strong>Precisão monetária:</strong> cálculos em centavos usando inteiros e <code>BigInt</code> no schema para evitar erro de ponto flutuante.</li>
               <li><strong>API Receita Federal:</strong> cliente próprio comunicando com a API Java da Calculadora RTC para apurar CBS, IBS e Imposto Seletivo.</li>
               <li><strong>Validação &amp; Testes:</strong> payloads validados com Zod nos Route Handlers e suíte de testes unitários em Vitest.</li>
             </ul>
-          </div>
-          <div class="mono" style="font-size:11.5px; color:var(--ink-3);">
-            status: código aberto no github
           </div>
         </div>
       </article>
@@ -1104,7 +1507,7 @@
       <!-- 02 a 10. Grid simétrico de 3 colunas (3x3) -->
       <div class="projects-grid">
         <!-- 02. Ubuntu 26.04 Mobile -->
-        <article class="project-card" data-cat="mobile">
+        <article class="project-card" data-cat="mobile" data-repo="ubuntu-mobile-ios">
           <div>
             <div class="proj-top mono">
               <span class="proj-num">02</span>
@@ -1120,22 +1523,26 @@
             <div class="proj-drawer">
               Arquitetura híbrida React 19 + Capacitor 8 + plugins nativos em Swift (<code>WKWebView</code>, telemetria de hardware, TTS e captura de tela), Modo Convidado isolado, 36 testes em Vitest e build automático de <code>.ipa</code> via GitHub Actions (macOS/Xcode).
             </div>
+            <span class="proj-gh-meta mono" data-repo="ubuntu-mobile-ios"></span>
           </div>
 
           <div class="proj-bottom">
             <div class="tag-row mono">
-              <span class="tag">typescript</span>
-              <span class="tag">capacitor</span>
-              <span class="tag">swift / ios</span>
+              <button type="button" class="tag tag-btn" data-tag="typescript">typescript</button>
+              <button type="button" class="tag tag-btn" data-tag="capacitor">capacitor</button>
+              <button type="button" class="tag tag-btn" data-tag="swift / ios">swift / ios</button>
             </div>
-            <a href="https://github.com/teylonkkjk/ubuntu-mobile-ios" target="_blank" rel="noreferrer" class="repo-link mono">
-              repo <span>↗</span>
-            </a>
+            <div class="proj-links-group">
+              <button type="button" class="repo-link mono" data-case="ubuntu" style="color:var(--accent);">case study</button>
+              <a href="https://github.com/teylonkkjk/ubuntu-mobile-ios" target="_blank" rel="noreferrer" class="repo-link mono">
+                repo <span>↗</span>
+              </a>
+            </div>
           </div>
         </article>
 
         <!-- 03. NexoFin iOS -->
-        <article class="project-card" data-cat="mobile">
+        <article class="project-card" data-cat="mobile" data-repo="nexofin-ios">
           <div>
             <div class="proj-top mono">
               <span class="proj-num">03</span>
@@ -1151,22 +1558,26 @@
             <div class="proj-drawer">
               Construído em React 19 + TypeScript + Capacitor iOS com divisão exata de centavos em parcelas, importação CSV/OFX com detecção de duplicidades, PIN de 4 dígitos, backup JSON e pipeline CI gerando <code>.ipa</code> instalável via Sideloadly.
             </div>
+            <span class="proj-gh-meta mono" data-repo="nexofin-ios"></span>
           </div>
 
           <div class="proj-bottom">
             <div class="tag-row mono">
-              <span class="tag">react</span>
-              <span class="tag">typescript</span>
-              <span class="tag">ios ipa</span>
+              <button type="button" class="tag tag-btn" data-tag="react">react</button>
+              <button type="button" class="tag tag-btn" data-tag="typescript">typescript</button>
+              <button type="button" class="tag tag-btn" data-tag="ios ipa">ios ipa</button>
             </div>
-            <a href="https://github.com/teylonkkjk/nexofin-ios" target="_blank" rel="noreferrer" class="repo-link mono">
-              repo <span>↗</span>
-            </a>
+            <div class="proj-links-group">
+              <button type="button" class="repo-link mono" data-case="nexofin" style="color:var(--accent);">case study</button>
+              <a href="https://github.com/teylonkkjk/nexofin-ios" target="_blank" rel="noreferrer" class="repo-link mono">
+                repo <span>↗</span>
+              </a>
+            </div>
           </div>
         </article>
 
         <!-- 04. TechStore -->
-        <article class="project-card" data-cat="web">
+        <article class="project-card" data-cat="web" data-repo="Tech-Store">
           <div>
             <div class="proj-top mono">
               <span class="proj-num">04</span>
@@ -1182,22 +1593,28 @@
             <div class="proj-drawer">
               Front-end em React + TypeScript + Tailwind CSS + Context API (<code>useShop</code>) integrado a API REST própria em Node.js + Express com autenticação, gestão de pedidos e baixa automática de estoque.
             </div>
+            <span class="proj-gh-meta mono" data-repo="Tech-Store"></span>
           </div>
 
           <div class="proj-bottom">
             <div class="tag-row mono">
-              <span class="tag">react</span>
-              <span class="tag">express</span>
-              <span class="tag">typescript</span>
+              <button type="button" class="tag tag-btn" data-tag="react">react</button>
+              <button type="button" class="tag tag-btn" data-tag="express">express</button>
+              <button type="button" class="tag tag-btn" data-tag="typescript">typescript</button>
             </div>
-            <a href="https://github.com/teylonkkjk/Tech-Store" target="_blank" rel="noreferrer" class="repo-link mono">
-              repo <span>↗</span>
-            </a>
+            <div class="proj-links-group">
+              <a href="https://youtu.be/l-xyiuUCqf0" target="_blank" rel="noreferrer" class="repo-link mono" style="color:var(--accent);">
+                demo <span>↗</span>
+              </a>
+              <a href="https://github.com/teylonkkjk/Tech-Store" target="_blank" rel="noreferrer" class="repo-link mono">
+                repo <span>↗</span>
+              </a>
+            </div>
           </div>
         </article>
 
         <!-- 05. Taskflow -->
-        <article class="project-card" data-cat="web">
+        <article class="project-card" data-cat="web" data-repo="Gestao_Task_Setores">
           <div>
             <div class="proj-top mono">
               <span class="proj-num">05</span>
@@ -1213,13 +1630,14 @@
             <div class="proj-drawer">
               Middleware e decoradores RBAC no Django garantindo isolamento por setor, modelagem relacional normalizada em PostgreSQL e histórico de movimentações.
             </div>
+            <span class="proj-gh-meta mono" data-repo="Gestao_Task_Setores"></span>
           </div>
 
           <div class="proj-bottom">
             <div class="tag-row mono">
-              <span class="tag">python</span>
-              <span class="tag">django</span>
-              <span class="tag">postgresql</span>
+              <button type="button" class="tag tag-btn" data-tag="python">python</button>
+              <button type="button" class="tag tag-btn" data-tag="django">django</button>
+              <button type="button" class="tag tag-btn" data-tag="postgresql">postgresql</button>
             </div>
             <a href="https://github.com/teylonkkjk/Gestao_Task_Setores" target="_blank" rel="noreferrer" class="repo-link mono">
               repo <span>↗</span>
@@ -1228,7 +1646,7 @@
         </article>
 
         <!-- 06. TT-ANABOLIC -->
-        <article class="project-card" data-cat="web">
+        <article class="project-card" data-cat="web" data-repo="TT-ANABOLIC">
           <div>
             <div class="proj-top mono">
               <span class="proj-num">06</span>
@@ -1244,13 +1662,14 @@
             <div class="proj-drawer">
               Uso de blocos <code>@transaction.atomic</code> e trava de linha no banco durante o fechamento do pedido para evitar venda simultânea sem saldo, além de disparo via SMTP.
             </div>
+            <span class="proj-gh-meta mono" data-repo="TT-ANABOLIC"></span>
           </div>
 
           <div class="proj-bottom">
             <div class="tag-row mono">
-              <span class="tag">python</span>
-              <span class="tag">django</span>
-              <span class="tag">sqlite</span>
+              <button type="button" class="tag tag-btn" data-tag="python">python</button>
+              <button type="button" class="tag tag-btn" data-tag="django">django</button>
+              <button type="button" class="tag tag-btn" data-tag="sqlite">sqlite</button>
             </div>
             <a href="https://github.com/teylonkkjk/TT-ANABOLIC" target="_blank" rel="noreferrer" class="repo-link mono">
               repo <span>↗</span>
@@ -1259,7 +1678,7 @@
         </article>
 
         <!-- 07. OSTREMBOLONO -->
-        <article class="project-card" data-cat="web">
+        <article class="project-card" data-cat="web" data-repo="ostrembolono">
           <div>
             <div class="proj-top mono">
               <span class="proj-num">07</span>
@@ -1275,13 +1694,14 @@
             <div class="proj-drawer">
               SPA leve em React + Vite com busca reativa client-side, componentização limpa e interface responsiva estilizada com Tailwind CSS.
             </div>
+            <span class="proj-gh-meta mono" data-repo="ostrembolono"></span>
           </div>
 
           <div class="proj-bottom">
             <div class="tag-row mono">
-              <span class="tag">react</span>
-              <span class="tag">vite</span>
-              <span class="tag">tailwind</span>
+              <button type="button" class="tag tag-btn" data-tag="react">react</button>
+              <button type="button" class="tag tag-btn" data-tag="vite">vite</button>
+              <button type="button" class="tag tag-btn" data-tag="tailwind">tailwind</button>
             </div>
             <a href="https://github.com/teylonkkjk/ostrembolono" target="_blank" rel="noreferrer" class="repo-link mono">
               repo <span>↗</span>
@@ -1290,7 +1710,7 @@
         </article>
 
         <!-- 08. Terça Feira -->
-        <article class="project-card" data-cat="ai">
+        <article class="project-card" data-cat="ai" data-repo="terca-feira">
           <div>
             <div class="proj-top mono">
               <span class="proj-num">08</span>
@@ -1306,13 +1726,14 @@
             <div class="proj-drawer">
               Pipeline local combinando transcrição de áudio com OpenAI Whisper, busca semântica RAG via ChromaDB e inferência com Llama 3.1 no Ollama.
             </div>
+            <span class="proj-gh-meta mono" data-repo="terca-feira"></span>
           </div>
 
           <div class="proj-bottom">
             <div class="tag-row mono">
-              <span class="tag">python</span>
-              <span class="tag">ollama</span>
-              <span class="tag">chromadb</span>
+              <button type="button" class="tag tag-btn" data-tag="python">python</button>
+              <button type="button" class="tag tag-btn" data-tag="ollama">ollama</button>
+              <button type="button" class="tag tag-btn" data-tag="chromadb">chromadb</button>
             </div>
             <a href="https://github.com/teylonkkjk/terca-feira" target="_blank" rel="noreferrer" class="repo-link mono">
               repo <span>↗</span>
@@ -1321,7 +1742,7 @@
         </article>
 
         <!-- 09. CHAT-BOT-LOCAL -->
-        <article class="project-card" data-cat="ai">
+        <article class="project-card" data-cat="ai" data-repo="CHAT-BOT-LOCAL">
           <div>
             <div class="proj-top mono">
               <span class="proj-num">09</span>
@@ -1337,13 +1758,14 @@
             <div class="proj-drawer">
               Back-end Django atuando como proxy de streaming HTTP para modelos locais do Ollama e armazenamento estruturado das conversas em SQLite.
             </div>
+            <span class="proj-gh-meta mono" data-repo="CHAT-BOT-LOCAL"></span>
           </div>
 
           <div class="proj-bottom">
             <div class="tag-row mono">
-              <span class="tag">django</span>
-              <span class="tag">ollama</span>
-              <span class="tag">streaming</span>
+              <button type="button" class="tag tag-btn" data-tag="django">django</button>
+              <button type="button" class="tag tag-btn" data-tag="ollama">ollama</button>
+              <button type="button" class="tag tag-btn" data-tag="streaming">streaming</button>
             </div>
             <a href="https://github.com/teylonkkjk/CHAT-BOT-LOCAL" target="_blank" rel="noreferrer" class="repo-link mono">
               repo <span>↗</span>
@@ -1352,7 +1774,7 @@
         </article>
 
         <!-- 10. NTO Overdrive -->
-        <article class="project-card" data-cat="ai">
+        <article class="project-card" data-cat="ai" data-repo="nto-overdrive-bot">
           <div>
             <div class="proj-top mono">
               <span class="proj-num">10</span>
@@ -1368,13 +1790,14 @@
             <div class="proj-drawer">
               Interface Tkinter desacoplada da rotina de cálculo de cooldowns e engine matemática de simulação em Python puro.
             </div>
+            <span class="proj-gh-meta mono" data-repo="nto-overdrive-bot"></span>
           </div>
 
           <div class="proj-bottom">
             <div class="tag-row mono">
-              <span class="tag">python</span>
-              <span class="tag">tkinter</span>
-              <span class="tag">automation</span>
+              <button type="button" class="tag tag-btn" data-tag="python">python</button>
+              <button type="button" class="tag tag-btn" data-tag="tkinter">tkinter</button>
+              <button type="button" class="tag tag-btn" data-tag="automation">automation</button>
             </div>
             <a href="https://github.com/teylonkkjk/nto-overdrive-bot" target="_blank" rel="noreferrer" class="repo-link mono">
               repo <span>↗</span>
@@ -1382,20 +1805,21 @@
           </div>
         </article>
       </div>
+      <div id="proj-empty" class="proj-empty mono"></div>
     </section>
 
     <!-- Stack Técnica -->
     <section id="stack" class="container section reveal">
       <div class="sec-header">
         <div>
-          <div class="sec-kicker mono">02 // Ferramentas</div>
-          <h2 class="sec-title">Stack do dia a dia</h2>
+          <div class="sec-kicker mono" data-i18n="stack-kicker">02 // Ferramentas</div>
+          <h2 class="sec-title" data-i18n="stack-title">Stack do dia a dia</h2>
         </div>
       </div>
 
       <div class="stack-table">
         <div class="stack-col">
-          <h3>Back-end &amp; Dados <span class="mono">01</span></h3>
+          <h3 data-i18n-html="stack-c1">Back-end &amp; Dados <span class="mono">01</span></h3>
           <ul class="stack-items">
             <li><span>Python &amp; Django / DRF</span> <small class="mono">APIs &amp; ORM</small></li>
             <li><span>Node.js &amp; Next.js APIs</span> <small class="mono">Route Handlers</small></li>
@@ -1405,7 +1829,7 @@
         </div>
 
         <div class="stack-col">
-          <h3>Front-end &amp; Mobile <span class="mono">02</span></h3>
+          <h3 data-i18n-html="stack-c2">Front-end &amp; Mobile <span class="mono">02</span></h3>
           <ul class="stack-items">
             <li><span>TypeScript &amp; JavaScript</span> <small class="mono">Tipagem estrita</small></li>
             <li><span>Next.js &amp; React</span> <small class="mono">SSR &amp; Client UI</small></li>
@@ -1415,7 +1839,7 @@
         </div>
 
         <div class="stack-col">
-          <h3>IA Local, Testes &amp; Infra <span class="mono">03</span></h3>
+          <h3 data-i18n-html="stack-c3">IA Local, Testes &amp; Infra <span class="mono">03</span></h3>
           <ul class="stack-items">
             <li><span>Ollama (Llama 3.1)</span> <small class="mono">LLMs offline</small></li>
             <li><span>Whisper &amp; ChromaDB</span> <small class="mono">Áudio &amp; RAG</small></li>
@@ -1426,76 +1850,101 @@
       </div>
     </section>
 
+    <!-- Agora (/now) -->
+    <section id="agora" class="container section reveal">
+      <div class="sec-header">
+        <div>
+          <div class="sec-kicker mono" data-i18n="now-kicker">03 // Agora</div>
+          <h2 class="sec-title" data-i18n="now-title">O que estou construindo atualmente</h2>
+        </div>
+      </div>
+
+      <div class="now-grid">
+        <div class="now-card">
+          <h3 data-i18n-html="now-1-t">Mobile &amp; iOS Nativo</h3>
+          <p data-i18n="now-1-p">Evoluindo integrações híbridas com Capacitor + Swift (WebView Pro, telemetria de hardware, TTS e pipelines automáticos de `.ipa` no macOS Xcode).</p>
+        </div>
+        <div class="now-card">
+          <h3 data-i18n-html="now-2-t">IA Local &amp; Agentes</h3>
+          <p data-i18n="now-2-p">Arquiteturas de Tool Calling, RAG vetorial e workflows autônomos com Ollama, Whisper e n8n preservando 100% da privacidade offline.</p>
+        </div>
+        <div class="now-card">
+          <h3 data-i18n-html="now-3-t">Ciência da Computação</h3>
+          <p data-i18n="now-3-p">Bacharelado em andamento na UNINASSAU (previsão 2028) focado em estruturas de dados, arquitetura de software e sistemas operacionais.</p>
+        </div>
+      </div>
+    </section>
+
     <!-- Trajetória -->
     <section id="trajetoria" class="container section reveal">
       <div class="sec-header">
         <div>
-          <div class="sec-kicker mono">03 // Trajetória</div>
-          <h2 class="sec-title">Experiência &amp; Formação</h2>
+          <div class="sec-kicker mono" data-i18n="traj-kicker">04 // Trajetória</div>
+          <h2 class="sec-title" data-i18n="traj-title">Experiência &amp; Formação</h2>
         </div>
       </div>
 
       <div class="timeline-grid">
         <div class="panel">
-          <div class="panel-title mono">Experiência &amp; Graduação</div>
+          <div class="panel-title mono" data-i18n="traj-p1">Experiência &amp; Graduação</div>
 
           <div class="tl-item">
             <div class="tl-head">
-              <strong>Analista de Dados</strong>
-              <span class="mono">Mar 2026 — Mai 2026</span>
+              <strong data-i18n="exp-1-r">Analista de Dados</strong>
+              <span class="mono" data-i18n="exp-1-d">Mar 2026 — Mai 2026</span>
             </div>
             <div class="tl-org">Stringhini</div>
-            <p>Tratamento, higienização e estruturação de bases complexas, com criação de dashboards e relatórios gerenciais para apoiar decisões estratégicas.</p>
+            <p data-i18n="exp-1-p">Tratamento, higienização e estruturação de bases complexas, com criação de dashboards e relatórios gerenciais para apoiar decisões estratégicas.</p>
           </div>
 
           <div class="tl-item">
             <div class="tl-head">
-              <strong>Técnico de TI</strong>
-              <span class="mono">Jan 2022 — Mar 2025</span>
+              <strong data-i18n="exp-2-r">Técnico de TI</strong>
+              <span class="mono" data-i18n="exp-2-d">Jan 2022 — Mar 2025</span>
             </div>
             <div class="tl-org">Miny Preço</div>
-            <p>Infraestrutura local, manutenção de hardware e redes LAN/WLAN, além de suporte contínuo aos sistemas de PDV.</p>
+            <p data-i18n-html="exp-2-p">Infraestrutura local, manutenção de hardware e redes LAN/WLAN, além de suporte contínuo aos sistemas de PDV.</p>
           </div>
 
           <div class="tl-item">
             <div class="tl-head">
-              <strong>Bacharelado em Ciência da Computação</strong>
-              <span class="mono">Em andamento</span>
+              <strong data-i18n="exp-3-r">Bacharelado em Ciência da Computação</strong>
+              <span class="mono" data-i18n="exp-3-d">Em andamento · 2028</span>
             </div>
             <div class="tl-org">UNINASSAU</div>
-            <p>Estruturas de dados, algoritmos, engenharia de software, bancos relacionais e inteligência artificial.</p>
+            <p data-i18n="exp-3-p">Estruturas de dados, algoritmos, engenharia de software, bancos relacionais e inteligência artificial.</p>
           </div>
         </div>
 
         <div class="panel">
-          <div class="panel-title mono">Especializações (Udemy)</div>
+          <div class="panel-title mono" data-i18n="traj-p2">Especializações (Udemy)</div>
 
           <div class="tl-item">
             <div class="tl-head">
-              <strong>IA, APIs, RAG e Agentes Inteligentes</strong>
+              <strong data-i18n="cert-1-t">IA, APIs, RAG e Agentes Inteligentes</strong>
             </div>
-            <p>Arquitetura RAG, integração de LLMs, Docker, protocolo MCP e automação.</p>
+            <p data-i18n="cert-1-p">Arquitetura RAG, integração de LLMs, Docker, protocolo MCP e automação.</p>
           </div>
 
           <div class="tl-item">
             <div class="tl-head">
-              <strong>APIs REST com Python &amp; DRF</strong>
+              <strong data-i18n-html="cert-2-t">APIs REST com Python &amp; DRF</strong>
             </div>
-            <p>Serializers, autenticação JWT, permissões, paginação e testes automatizados.</p>
+            <p data-i18n="cert-2-p">Serializers, autenticação JWT, permissões, paginação e testes automatizados.</p>
           </div>
 
           <div class="tl-item">
             <div class="tl-head">
-              <strong>Next.js &amp; React do Zero ao Avançado</strong>
+              <strong data-i18n-html="cert-3-t">Next.js &amp; React do Zero ao Avançado</strong>
             </div>
-            <p>Hooks, Server Components, SSR, roteamento e integração com APIs.</p>
+            <p data-i18n="cert-3-p">Hooks, Server Components, SSR, roteamento e integração com APIs.</p>
           </div>
 
           <div class="tl-item">
             <div class="tl-head">
-              <strong>Desenvolvimento Web com Django + Python/JS</strong>
+              <strong data-i18n="cert-4-t">Desenvolvimento Web com Django + Python/JS</strong>
             </div>
-            <p>ORM avançado, Class-Based Views, segurança, deploy e manipulação de DOM.</p>
+            <p data-i18n="cert-4-p">ORM avançado, Class-Based Views, segurança, deploy e manipulação de DOM.</p>
           </div>
         </div>
       </div>
@@ -1503,12 +1952,12 @@
 
     <!-- Contato -->
     <section id="contato" class="container section reveal">
-      <div class="sec-kicker mono">04 // Contato</div>
+      <div class="sec-kicker mono" data-i18n="cont-kicker">05 // Contato</div>
       <div class="contact-strip">
         <div>
           <a href="mailto:oteylon84@gmail.com" class="big-mail">oteylon84@gmail.com</a>
-          <p style="margin-top:10px; font-size:14.5px; color:var(--ink-2); max-width:520px;">
-            Disponível para vagas em desenvolvimento Full Stack, criação de APIs, automações e novos sistemas.
+          <p data-i18n="cont-desc" style="margin-top:10px; font-size:14.5px; color:var(--ink-2); max-width:520px;">
+            Disponível para vagas em desenvolvimento Full Stack, apps Mobile (iOS/Capacitor), criação de APIs e automações com IA.
           </p>
         </div>
 
@@ -1518,9 +1967,19 @@
             target="_blank"
             rel="noreferrer"
             class="btn btn-solid"
+            data-i18n="cont-wa"
           >
             Chamar no WhatsApp ↗
           </a>
+          <a href="./cv/Teylon-Oliveira-CV-PT.pdf" target="_blank" rel="noreferrer" class="btn btn-outline mono">
+            CV PT ↓
+          </a>
+          <a href="./cv/Teylon-Oliveira-CV-EN.pdf" target="_blank" rel="noreferrer" class="btn btn-outline mono">
+            CV EN ↓
+          </a>
+          <button id="copy-recruiter-btn" type="button" class="btn btn-outline mono" data-i18n="cont-pitch">
+            Copiar resumo p/ recrutador
+          </button>
           <a href="https://github.com/teylonkkjk" target="_blank" rel="noreferrer" class="btn btn-outline">
             GitHub ↗
           </a>
@@ -1535,7 +1994,7 @@
   <footer class="footer">
     <div class="container footer-inner mono">
       <span>Teylon Carvalho Oliveira · Teresina, Piauí</span>
-      <span>pressione Ctrl+K para navegar rápido</span>
+      <span data-i18n="footer-hint">⌘K para comandos · &gt;_ para abrir terminal</span>
     </div>
   </footer>
 
@@ -1544,222 +2003,73 @@
     <div class="cmd-dialog">
       <div class="cmd-input-wrap mono">
         <span>&gt;</span>
-        <input id="cmd-search" type="text" class="cmd-input mono" placeholder="Ir para seção, copiar e-mail, abrir GitHub..." autocomplete="off" />
+        <input id="cmd-search" type="text" class="cmd-input mono" placeholder="Ir para seção, abrir terminal, baixar CV, GitHub..." autocomplete="off" />
       </div>
       <div id="cmd-results" class="cmd-list mono"></div>
     </div>
   </div>
 
-  <script>
-    // Tema claro / escuro
-    (function () {
-      var btn = document.getElementById("theme-toggle");
-      function sync() {
-        var dark = document.documentElement.classList.contains("dark");
-        btn.textContent = dark ? "tema: escuro" : "tema: claro";
-      }
-      sync();
-      btn.addEventListener("click", function () {
-        var next = !document.documentElement.classList.contains("dark");
-        document.documentElement.classList.toggle("dark", next);
-        try { localStorage.setItem("teylon_portfolio_theme", next ? "dark" : "light"); } catch (e) {}
-        sync();
-      });
-    })();
+  <!-- Case Study Modal -->
+  <div id="cs-modal" class="cmd-backdrop" role="dialog" aria-modal="true" aria-labelledby="cs-title">
+    <div class="rich-dialog">
+      <div class="rich-head">
+        <div>
+          <div id="cs-kicker" class="rich-kicker mono"></div>
+          <h3 id="cs-title" style="font-size:20px; font-weight:700;"></h3>
+        </div>
+        <button id="cs-close" type="button" class="tool-btn mono">ESC ✕</button>
+      </div>
+      <div class="cs-grid">
+        <div>
+          <div class="cs-block">
+            <h4 id="cs-h-prob" class="mono"></h4>
+            <p id="cs-prob"></p>
+          </div>
+          <div class="cs-block">
+            <h4 id="cs-h-arch" class="mono"></h4>
+            <p id="cs-arch"></p>
+          </div>
+          <div class="cs-block">
+            <h4 id="cs-h-dec" class="mono"></h4>
+            <ul id="cs-dec"></ul>
+          </div>
+          <div class="cs-block">
+            <h4 id="cs-h-imp" class="mono"></h4>
+            <p id="cs-imp"></p>
+          </div>
+        </div>
+        <div style="display:flex; flex-direction:column; gap:14px; justify-content:space-between;">
+          <div id="cs-mockup"></div>
+          <a id="cs-repo" href="#" target="_blank" rel="noreferrer" class="btn btn-solid mono" style="justify-content:center;"></a>
+        </div>
+      </div>
+    </div>
+  </div>
 
-    // Copiar e-mail
-    (function () {
-      var btn = document.getElementById("copy-mail-btn");
-      var label = document.getElementById("copy-mail-label");
-      var email = "oteylon84@gmail.com";
-      btn.addEventListener("click", function () {
-        if (navigator.clipboard) navigator.clipboard.writeText(email);
-        label.textContent = "copiado: " + email;
-        setTimeout(function () { label.textContent = email; }, 1800);
-      });
-    })();
+  <!-- Mini Interactive Terminal Modal -->
+  <div id="term-modal" class="cmd-backdrop" role="dialog" aria-modal="true" aria-label="Terminal Interativo">
+    <div class="term-dialog">
+      <div class="term-topbar">
+        <span>teylon@ubuntu-mobile: ~</span>
+        <button id="term-close" type="button" class="tool-btn mono" style="height:26px; background:#18181b; border-color:#27272a; color:#d4d4d8;">ESC ✕</button>
+      </div>
+      <div class="term-chips">
+        <button type="button" class="term-chip" data-tcmd="help">help</button>
+        <button type="button" class="term-chip" data-tcmd="neofetch">neofetch</button>
+        <button type="button" class="term-chip" data-tcmd="ls">ls</button>
+        <button type="button" class="term-chip" data-tcmd="skills">skills</button>
+        <button type="button" class="term-chip" data-tcmd="cv">cv</button>
+        <button type="button" class="term-chip" data-tcmd="lang">lang</button>
+        <button type="button" class="term-chip" data-tcmd="theme">theme</button>
+      </div>
+      <div id="term-output" class="term-output"></div>
+      <div class="term-input-row">
+        <span class="term-prompt">teylon@portfolio:~$</span>
+        <input id="term-input" type="text" class="term-input" placeholder="help, neofetch, ls, cv..." autocomplete="off" />
+      </div>
+    </div>
+  </div>
 
-    // Relógio local + Barra de scroll + Scroll spy
-    (function () {
-      var clockEl = document.getElementById("clock-label");
-      function updateClock() {
-        try {
-          var t = new Date().toLocaleTimeString("pt-BR", {
-            timeZone: "America/Fortaleza",
-            hour: "2-digit",
-            minute: "2-digit"
-          });
-          clockEl.textContent = "Teresina, Piauí · " + t;
-        } catch (e) {}
-      }
-      updateClock();
-      setInterval(updateClock, 30000);
-
-      var scrollBar = document.getElementById("scroll-bar");
-      var links = document.querySelectorAll(".nav-link");
-      var sections = ["projetos", "stack", "trajetoria", "contato"].map(function (id) {
-        return document.getElementById(id);
-      });
-
-      function onScroll() {
-        var h = document.documentElement.scrollHeight - window.innerHeight;
-        if (h > 0) scrollBar.style.width = Math.min(100, (window.scrollY / h) * 100) + "%";
-        var y = window.scrollY + 130;
-        var active = "";
-        sections.forEach(function (s) {
-          if (s && s.offsetTop <= y) active = s.id;
-        });
-        links.forEach(function (a) {
-          a.classList.toggle("active", a.getAttribute("href") === "#" + active);
-        });
-      }
-      window.addEventListener("scroll", onScroll, { passive: true });
-      onScroll();
-    })();
-
-    // Scroll reveal
-    (function () {
-      var els = document.querySelectorAll(".reveal");
-      if (!("IntersectionObserver" in window)) {
-        els.forEach(function (e) { e.classList.add("visible"); });
-        return;
-      }
-      var io = new IntersectionObserver(function (entries) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("visible");
-            io.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.06 });
-      els.forEach(function (e) { io.observe(e); });
-    })();
-
-    // Filtro de projetos + Gaveta de detalhes técnicos
-    (function () {
-      var filterBtns = document.querySelectorAll(".filter-btn");
-      var items = document.querySelectorAll("[data-cat]");
-
-      filterBtns.forEach(function (btn) {
-        btn.addEventListener("click", function () {
-          var f = btn.getAttribute("data-filter");
-          filterBtns.forEach(function (b) { b.classList.toggle("active", b === btn); });
-          items.forEach(function (el) {
-            var show = f === "all" || el.getAttribute("data-cat") === f;
-            el.classList.toggle("hidden", !show);
-          });
-        });
-      });
-
-      document.querySelectorAll(".proj-details-btn").forEach(function (btn) {
-        btn.addEventListener("click", function () {
-          var drawer = btn.nextElementSibling;
-          var open = drawer.classList.toggle("open");
-          btn.setAttribute("aria-expanded", String(open));
-          btn.textContent = open ? "- ocultar detalhes" : "+ detalhes técnicos";
-        });
-      });
-    })();
-
-    // Command Palette (Ctrl+K)
-    (function () {
-      var modal = document.getElementById("cmd-modal");
-      var openBtn = document.getElementById("open-cmd");
-      var input = document.getElementById("cmd-search");
-      var listEl = document.getElementById("cmd-results");
-      var selectedIdx = 0;
-
-      var COMMANDS = [
-        { label: "Ir para Projetos", hint: "#projetos", run: function () { location.hash = "#projetos"; } },
-        { label: "Ir para Stack técnica", hint: "#stack", run: function () { location.hash = "#stack"; } },
-        { label: "Ir para Experiência & Formação", hint: "#trajetoria", run: function () { location.hash = "#trajetoria"; } },
-        { label: "Ir para Contato", hint: "#contato", run: function () { location.hash = "#contato"; } },
-        { label: "Alternar tema claro / escuro", hint: "theme", run: function () { document.getElementById("theme-toggle").click(); } },
-        { label: "Copiar e-mail (oteylon84@gmail.com)", hint: "clipboard", run: function () { document.getElementById("copy-mail-btn").click(); } },
-        { label: "Abrir GitHub (teylonkkjk)", hint: "externo", run: function () { window.open("https://github.com/teylonkkjk", "_blank"); } },
-        { label: "Abrir Vértice Finanças no GitHub", hint: "repo", run: function () { window.open("https://github.com/teylonkkjk/vertice-financas", "_blank"); } },
-        { label: "Abrir Ubuntu 26.04 Mobile no GitHub", hint: "repo", run: function () { window.open("https://github.com/teylonkkjk/ubuntu-mobile-ios", "_blank"); } },
-        { label: "Abrir NexoFin iOS no GitHub", hint: "repo", run: function () { window.open("https://github.com/teylonkkjk/nexofin-ios", "_blank"); } },
-        { label: "Abrir TechStore no GitHub", hint: "repo", run: function () { window.open("https://github.com/teylonkkjk/Tech-Store", "_blank"); } },
-        { label: "Abrir LinkedIn", hint: "externo", run: function () { window.open("https://www.linkedin.com/in/teylonoliveira/", "_blank"); } }
-      ];
-
-      function getFiltered() {
-        var q = input.value.trim().toLowerCase();
-        if (!q) return COMMANDS;
-        return COMMANDS.filter(function (c) {
-          return c.label.toLowerCase().indexOf(q) !== -1 || c.hint.toLowerCase().indexOf(q) !== -1;
-        });
-      }
-
-      function render() {
-        var items = getFiltered();
-        if (selectedIdx >= items.length) selectedIdx = 0;
-        listEl.innerHTML = "";
-        if (!items.length) {
-          listEl.innerHTML = '<div class="cmd-item"><span>Nenhum comando encontrado</span></div>';
-          return;
-        }
-        items.forEach(function (cmd, idx) {
-          var btn = document.createElement("button");
-          btn.type = "button";
-          btn.className = "cmd-item" + (idx === selectedIdx ? " selected" : "");
-          btn.innerHTML = "<span>" + cmd.label + "</span><small>" + cmd.hint + "</small>";
-          btn.addEventListener("click", function () {
-            close();
-            cmd.run();
-          });
-          listEl.appendChild(btn);
-        });
-      }
-
-      function open() {
-        modal.classList.add("open");
-        input.value = "";
-        selectedIdx = 0;
-        render();
-        input.focus();
-      }
-
-      function close() {
-        modal.classList.remove("open");
-      }
-
-      openBtn.addEventListener("click", open);
-      modal.addEventListener("click", function (e) {
-        if (e.target === modal) close();
-      });
-
-      input.addEventListener("input", function () {
-        selectedIdx = 0;
-        render();
-      });
-
-      document.addEventListener("keydown", function (e) {
-        if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") {
-          e.preventDefault();
-          modal.classList.contains("open") ? close() : open();
-          return;
-        }
-        if (!modal.classList.contains("open")) return;
-        var items = getFiltered();
-        if (e.key === "Escape") {
-          close();
-        } else if (e.key === "ArrowDown") {
-          e.preventDefault();
-          selectedIdx = items.length ? (selectedIdx + 1) % items.length : 0;
-          render();
-        } else if (e.key === "ArrowUp") {
-          e.preventDefault();
-          selectedIdx = items.length ? (selectedIdx - 1 + items.length) % items.length : 0;
-          render();
-        } else if (e.key === "Enter" && items[selectedIdx]) {
-          e.preventDefault();
-          close();
-          items[selectedIdx].run();
-        }
-      });
-    })();
-  </script>
+  <script src="./app.js" defer></script>
 </body>
 </html>

@@ -1,6 +1,6 @@
 # Portfólio — Teylon Oliveira
 
-Portfólio pessoal desenvolvido em HTML5, CSS3 e JavaScript puro (sem dependências de build) apresentando projetos Full Stack, stack técnica, trajetória profissional e contato direto.
+Portfólio pessoal desenvolvido em **HTML5, CSS3 e JavaScript puro** (sem dependências de build) apresentando projetos Full Stack, aplicativos nativos iOS, Case Studies técnicos, currículos ATS em Português e Inglês e terminal interativo.
 
 **Acesse online:** [portifolio-teylonkkjk.vercel.app](https://portifolio-teylonkkjk.vercel.app)
 
@@ -8,10 +8,28 @@ Portfólio pessoal desenvolvido em HTML5, CSS3 e JavaScript puro (sem dependênc
 
 ## O que foi construído
 
-- **Tema claro / escuro persistente:** preferência salva em `localStorage` com troca dinâmica via CSS custom properties.
-- **Projetos filtráveis e detalhes técnicos:** filtro por categoria (`Todos`, `Mobile & iOS`, `Web & Back-end`, `IA & Automação`) e gaveta expansível com decisões de arquitetura de cada projeto.
-- **Paleta de comandos (`Ctrl+K`):** modal de navegação rápida por teclado e clique para pular entre seções, alternar tema, copiar e-mail e abrir links.
-- **Indicadores úteis:** barra de progresso de leitura no topo, scroll-spy nos links de navegação e relógio local de Teresina, PI.
+- **Modo Bilíngue (`PT / EN`):** tradução instantânea de toda a página, projetos, Case Studies, trajetória e paleta de comandos salva em `localStorage`.
+- **Currículos PDF ATS (`PT-BR` e `EN`):** download direto em 1 clique pelo Hero, seção de Contato, `Ctrl+K` e Mini Terminal (`cv/Teylon-Oliveira-CV-PT.pdf` e `cv/Teylon-Oliveira-CV-EN.pdf`).
+- **Destaque Alternável & Mockups Visuais:** troca rápida entre **Vértice Finanças (Full-Stack Web)** e **Ubuntu 26.04 Mobile (OS para iOS)** com prévia visual e decisões de engenharia.
+- **Modal de Case Studies:** visão aprofundada (*Problema → Arquitetura → Decisões Técnicas → Resultado*) para **Vértice Finanças**, **Ubuntu 26.04 Mobile** e **NexoFin iOS**.
+- **Busca, Filtro por Tags e Categorias:** filtro por categoria (`Todos`, `Mobile & iOS`, `Web & Back-end`, `IA & Automação`), busca textual livre e clique direto em qualquer tag de tecnologia.
+- **Mini Terminal Interativo (`>_`):** shell estilizado (`help`, `neofetch`, `ls`, `skills`, `now`, `cv`, `contact`, `theme`, `lang`) com histórico por setas e atalhos rápidos.
+- **GitHub API Live Sync + Seção `/now`:** contagem de repositórios públicos e datas de atualização com cache de 1h em `localStorage`, além de painel **Agora** e cópia de resumo para recrutadores.
+- **Identidade Social (Open Graph + Favicon SVG):** card editorial (`og-card.png`) e favicon vetorial (`favicon.svg`) configurados para prévias no LinkedIn e WhatsApp.
+
+## Estrutura de arquivos
+
+```text
+Portifolio/
+├── index.html
+├── app.js
+├── favicon.svg
+├── og-card.png
+├── README.md
+└── cv/
+    ├── Teylon-Oliveira-CV-PT.pdf
+    └── Teylon-Oliveira-CV-EN.pdf
+```
 
 ## Projetos listados
 
@@ -27,8 +45,6 @@ Portfólio pessoal desenvolvido em HTML5, CSS3 e JavaScript puro (sem dependênc
 10. **NTO Overdrive — Simulador & Bot** (`Python`, `Tkinter`)
 
 ## Como rodar localmente
-
-Por ser uma página estática em arquivo único (`index.html`), basta abrir o arquivo no navegador ou servir a pasta com qualquer servidor HTTP local:
 
 ```bash
 npx serve .
