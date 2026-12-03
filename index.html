@@ -1128,23 +1128,30 @@
       color: var(--ink);
     }
 
-    .mk-bars {
+    .mk-rows {
       display: flex;
       flex-direction: column;
       gap: 5px;
     }
 
-    .mk-bar {
-      height: 5px;
-      border-radius: 99px;
-      background: var(--line);
-      overflow: hidden;
+    .mk-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      padding: 5px 8px;
+      border-radius: 4px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      font-size: 10.5px;
+      color: var(--ink-2);
     }
 
-    .mk-bar span {
-      display: block;
-      height: 100%;
-      background: var(--accent);
+    .mk-row-badge {
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 10px;
+      white-space: nowrap;
     }
 
     .mk-term {

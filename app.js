@@ -26,18 +26,19 @@
   }
 
   function renderMockup(id) {
+    var en = currentLang === "en";
     if (id === "ubuntu") {
       return (
         '<div class="mockup-frame mockup-phone" aria-label="Ubuntu Mobile iOS Preview">' +
-          '<div class="mk-top"><span>Ubuntu 26.04 Mobile</span><span class="mk-dot">fullscreen</span></div>' +
+          '<div class="mk-top"><span>Ubuntu 26.04 Mobile</span><span class="mk-dot">Swift · Fullscreen</span></div>' +
           '<div class="mk-ubuntu-body">' +
             '<div class="mk-term">' +
-              '<div><span class="mk-prompt">ubuntu@iphone:~$</span> python3 app.py</div>' +
-              '<div class="mk-dim">✓ Swift Browser Pro 2.0 · AES-256 Vault</div>' +
-              '<div class="mk-dim">✓ VFS IndexedDB · 39 Apps · 36/36 tests</div>' +
+              '<div><span class="mk-prompt">ubuntu@iphone:~$</span> uname -a</div>' +
+              '<div class="mk-dim">✓ Swift Browser Pro 2.0 · VFS IndexedDB</div>' +
+              '<div class="mk-dim">✓ AES-256 Vault · 39 Apps · 36/36 Vitest</div>' +
             '</div>' +
             '<div class="mk-dock">' +
-              '<span>🌐</span><span>>_</span><span>📁</span><span>📝</span><span>🔐</span><span>⚙️</span>' +
+              '<span>🌐</span><span>&gt;_</span><span>📁</span><span>📝</span><span>🔐</span><span>⚙️</span>' +
             '</div>' +
           '</div>' +
         '</div>'
@@ -46,29 +47,29 @@
     if (id === "nexofin") {
       return (
         '<div class="mockup-frame mockup-phone" aria-label="NexoFin iOS Preview">' +
-          '<div class="mk-top"><span>NexoFin iOS</span><span class="mk-dot">offline</span></div>' +
+          '<div class="mk-top"><span>NexoFin iOS</span><span class="mk-dot">100% Offline</span></div>' +
           '<div class="mk-stat-row">' +
-            '<div class="mk-stat"><small>SCORE</small><strong>86/100</strong></div>' +
-            '<div class="mk-stat"><small>50/30/20</small><strong>ON TRACK</strong></div>' +
+            '<div class="mk-stat"><small>' + (en ? 'METHOD' : 'MÉTODO') + '</small><strong>' + (en ? '50/30/20 · 5 Pillars' : '50/30/20 · 5 Pilares') + '</strong></div>' +
+            '<div class="mk-stat"><small>' + (en ? 'PRIVACY' : 'SEGURANÇA') + '</small><strong>PIN + JSON / OFX</strong></div>' +
           '</div>' +
-          '<div class="mk-bars">' +
-            '<div class="mk-bar"><span style="width:74%"></span></div>' +
-            '<div class="mk-bar"><span style="width:48%"></span></div>' +
+          '<div class="mk-rows">' +
+            '<div class="mk-row"><span>' + (en ? 'Exact installment math (1x–48x)' : 'Rateio exato de parcelas (1x–48x)') + '</span><span class="mk-row-badge">ok</span></div>' +
+            '<div class="mk-row"><span>' + (en ? 'Avalanche vs Snowball payoff' : 'Quitação Avalanche vs Bola de Neve') + '</span><span class="mk-row-badge">12m</span></div>' +
           '</div>' +
         '</div>'
       );
     }
     return (
-      '<div class="mockup-frame" aria-label="Vértice Finanças Preview">' +
-        '<div class="mk-top"><span>vertice.app / dashboard</span><span class="mk-dot">BigInt · RTC API</span></div>' +
+      '<div class="mockup-frame" aria-label="Vértice Finanças Architecture">' +
+        '<div class="mk-top"><span>vertice-financas · stack</span><span class="mk-dot">BigInt · Prisma</span></div>' +
         '<div class="mk-stat-row">' +
-          '<div class="mk-stat"><small>SALDO</small><strong>R$ 18.420,50</strong></div>' +
-          '<div class="mk-stat"><small>CBS / IBS</small><strong>26,5% RTC</strong></div>' +
+          '<div class="mk-stat"><small>' + (en ? 'PRECISION' : 'PRECISÃO') + '</small><strong>' + (en ? 'BigInt (cents)' : 'BigInt (centavos)') + '</strong></div>' +
+          '<div class="mk-stat"><small>' + (en ? 'TAX API' : 'FISCAL') + '</small><strong>' + (en ? 'Brazil RTC API' : 'Receita Federal RTC') + '</strong></div>' +
         '</div>' +
-        '<div class="mk-bars">' +
-          '<div class="mk-bar"><span style="width:82%"></span></div>' +
-          '<div class="mk-bar"><span style="width:60%"></span></div>' +
-          '<div class="mk-bar"><span style="width:38%"></span></div>' +
+        '<div class="mk-rows">' +
+          '<div class="mk-row"><span>' + (en ? 'Tenant LGPD · HttpOnly + HMAC' : 'Isolamento LGPD · HttpOnly + HMAC') + '</span><span class="mk-row-badge">ok</span></div>' +
+          '<div class="mk-row"><span>' + (en ? 'PDF · XLSX · CSV reports' : 'Relatórios PDF · XLSX · CSV') + '</span><span class="mk-row-badge">' + (en ? 'native' : 'nativo') + '</span></div>' +
+          '<div class="mk-row"><span>Zod Route Handlers · Vitest</span><span class="mk-row-badge">ok</span></div>' +
         '</div>' +
       '</div>'
     );
