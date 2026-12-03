@@ -6,7 +6,7 @@
   <title>Teylon Oliveira — Desenvolvedor Full Stack</title>
   <meta
     name="description"
-    content="Portfólio de Teylon Oliveira. Desenvolvimento Full Stack com Python, Django, TypeScript, Next.js, React, PostgreSQL, SQLite e IA local."
+    content="Portfólio de Teylon Oliveira. Desenvolvimento Full Stack &amp; Mobile iOS com Python, Django, TypeScript, Next.js, React, Capacitor, Swift, PostgreSQL, SQLite e IA local."
   />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -1005,7 +1005,7 @@
           </h1>
 
           <p class="hero-desc enter e3">
-            Desenvolvo sistemas completos de ponta a ponta — de plataformas financeiras com cálculo fiscal da <strong>Receita Federal</strong> e e-commerces transacionais até assistentes de voz com <strong>Ollama e Whisper</strong> rodando 100% offline.
+            Desenvolvo sistemas completos de ponta a ponta — de plataformas financeiras com cálculo fiscal da <strong>Receita Federal</strong> e aplicativos nativos para <strong>iOS com Capacitor e Swift</strong> até assistentes de voz com <strong>Ollama e Whisper</strong> rodando 100% offline.
           </p>
 
           <div class="hero-actions enter e4">
@@ -1030,8 +1030,8 @@
             <span class="spec-val">Python · Django · DRF · Node.js</span>
           </div>
           <div class="spec-row">
-            <span class="spec-key">Front-end</span>
-            <span class="spec-val">TypeScript · Next.js · React · Tailwind</span>
+            <span class="spec-key">Front &amp; iOS</span>
+            <span class="spec-val">TypeScript · Next.js · React · Capacitor</span>
           </div>
           <div class="spec-row">
             <span class="spec-key">Persistência</span>
@@ -1054,8 +1054,9 @@
         </div>
 
         <div class="filters mono" role="tablist" aria-label="Filtrar projetos">
-          <button type="button" class="filter-btn active" data-filter="all">Todos (7)</button>
-          <button type="button" class="filter-btn" data-filter="web">Web &amp; Back-end (4)</button>
+          <button type="button" class="filter-btn active" data-filter="all">Todos (10)</button>
+          <button type="button" class="filter-btn" data-filter="mobile">Mobile &amp; iOS (2)</button>
+          <button type="button" class="filter-btn" data-filter="web">Web &amp; Back-end (5)</button>
           <button type="button" class="filter-btn" data-filter="ai">IA &amp; Automação (3)</button>
         </div>
       </div>
@@ -1100,13 +1101,106 @@
         </div>
       </article>
 
-      <!-- 02 a 07. Grid simétrico de 3 colunas -->
+      <!-- 02 a 10. Grid simétrico de 3 colunas (3x3) -->
       <div class="projects-grid">
-        <!-- 02. Taskflow -->
-        <article class="project-card" data-cat="web">
+        <!-- 02. Ubuntu 26.04 Mobile -->
+        <article class="project-card" data-cat="mobile">
           <div>
             <div class="proj-top mono">
               <span class="proj-num">02</span>
+              <span>React · TypeScript · Swift</span>
+            </div>
+            <h3 class="proj-title">Ubuntu 26.04 Mobile — OS para iOS</h3>
+            <p class="proj-desc">
+              Ambiente de desktop Linux autossuficiente para iPhone em tela cheia com VFS persistente em IndexedDB, Terminal/Python/JS/SQL/Git/Docker, Browser Pro nativo em Swift, Cofre AES-256 e 39 aplicativos integrados.
+            </p>
+            <button type="button" class="proj-details-btn mono" aria-expanded="false">
+              + detalhes técnicos
+            </button>
+            <div class="proj-drawer">
+              Arquitetura híbrida React 19 + Capacitor 8 + plugins nativos em Swift (<code>WKWebView</code>, telemetria de hardware, TTS e captura de tela), Modo Convidado isolado, 36 testes em Vitest e build automático de <code>.ipa</code> via GitHub Actions (macOS/Xcode).
+            </div>
+          </div>
+
+          <div class="proj-bottom">
+            <div class="tag-row mono">
+              <span class="tag">typescript</span>
+              <span class="tag">capacitor</span>
+              <span class="tag">swift / ios</span>
+            </div>
+            <a href="https://github.com/teylonkkjk/ubuntu-mobile-ios" target="_blank" rel="noreferrer" class="repo-link mono">
+              repo <span>↗</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- 03. NexoFin iOS -->
+        <article class="project-card" data-cat="mobile">
+          <div>
+            <div class="proj-top mono">
+              <span class="proj-num">03</span>
+              <span>React · Capacitor · iOS</span>
+            </div>
+            <h3 class="proj-title">NexoFin — Finanças Pessoais iOS</h3>
+            <p class="proj-desc">
+              Aplicativo financeiro nativo para iPhone 100% offline com score de saúde financeira (0–100), gestão de cartões e faturas parceladas, regra 50/30/20, metas, quitação de dívidas e projeção de 12 meses.
+            </p>
+            <button type="button" class="proj-details-btn mono" aria-expanded="false">
+              + detalhes técnicos
+            </button>
+            <div class="proj-drawer">
+              Construído em React 19 + TypeScript + Capacitor iOS com divisão exata de centavos em parcelas, importação CSV/OFX com detecção de duplicidades, PIN de 4 dígitos, backup JSON e pipeline CI gerando <code>.ipa</code> instalável via Sideloadly.
+            </div>
+          </div>
+
+          <div class="proj-bottom">
+            <div class="tag-row mono">
+              <span class="tag">react</span>
+              <span class="tag">typescript</span>
+              <span class="tag">ios ipa</span>
+            </div>
+            <a href="https://github.com/teylonkkjk/nexofin-ios" target="_blank" rel="noreferrer" class="repo-link mono">
+              repo <span>↗</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- 04. TechStore -->
+        <article class="project-card" data-cat="web">
+          <div>
+            <div class="proj-top mono">
+              <span class="proj-num">04</span>
+              <span>React · Node.js · Express</span>
+            </div>
+            <h3 class="proj-title">TechStore — E-Commerce Full-Stack</h3>
+            <p class="proj-desc">
+              Loja virtual de hardware e periféricos em SPA com catálogo filtrável em tempo real, carrinho persistente com trava de estoque, cálculo de frete e painel administrativo com métricas de faturamento.
+            </p>
+            <button type="button" class="proj-details-btn mono" aria-expanded="false">
+              + detalhes técnicos
+            </button>
+            <div class="proj-drawer">
+              Front-end em React + TypeScript + Tailwind CSS + Context API (<code>useShop</code>) integrado a API REST própria em Node.js + Express com autenticação, gestão de pedidos e baixa automática de estoque.
+            </div>
+          </div>
+
+          <div class="proj-bottom">
+            <div class="tag-row mono">
+              <span class="tag">react</span>
+              <span class="tag">express</span>
+              <span class="tag">typescript</span>
+            </div>
+            <a href="https://github.com/teylonkkjk/Tech-Store" target="_blank" rel="noreferrer" class="repo-link mono">
+              repo <span>↗</span>
+            </a>
+          </div>
+        </article>
+
+        <!-- 05. Taskflow -->
+        <article class="project-card" data-cat="web">
+          <div>
+            <div class="proj-top mono">
+              <span class="proj-num">05</span>
               <span>Django · PostgreSQL</span>
             </div>
             <h3 class="proj-title">Taskflow — Gestão Multi-Setor</h3>
@@ -1133,11 +1227,11 @@
           </div>
         </article>
 
-        <!-- 03. TT-ANABOLIC -->
+        <!-- 06. TT-ANABOLIC -->
         <article class="project-card" data-cat="web">
           <div>
             <div class="proj-top mono">
-              <span class="proj-num">03</span>
+              <span class="proj-num">06</span>
               <span>Django · SQLite</span>
             </div>
             <h3 class="proj-title">TT-ANABOLIC — E-Commerce</h3>
@@ -1164,11 +1258,11 @@
           </div>
         </article>
 
-        <!-- 06. OSTREMBOLONO (mantido no bloco Web para fechamento perfeito 3x1 no filtro Web) -->
+        <!-- 07. OSTREMBOLONO -->
         <article class="project-card" data-cat="web">
           <div>
             <div class="proj-top mono">
-              <span class="proj-num">04</span>
+              <span class="proj-num">07</span>
               <span>React · Vite</span>
             </div>
             <h3 class="proj-title">OSTREMBOLONO — Atlas Fitness</h3>
@@ -1195,11 +1289,11 @@
           </div>
         </article>
 
-        <!-- 05. Terça Feira -->
+        <!-- 08. Terça Feira -->
         <article class="project-card" data-cat="ai">
           <div>
             <div class="proj-top mono">
-              <span class="proj-num">05</span>
+              <span class="proj-num">08</span>
               <span>Python · IA Offline</span>
             </div>
             <h3 class="proj-title">Terça Feira — Assistente de Voz</h3>
@@ -1226,11 +1320,11 @@
           </div>
         </article>
 
-        <!-- 06. CHAT-BOT-LOCAL -->
+        <!-- 09. CHAT-BOT-LOCAL -->
         <article class="project-card" data-cat="ai">
           <div>
             <div class="proj-top mono">
-              <span class="proj-num">06</span>
+              <span class="proj-num">09</span>
               <span>Django · Ollama</span>
             </div>
             <h3 class="proj-title">Chatbot Local — Streaming LLM</h3>
@@ -1257,11 +1351,11 @@
           </div>
         </article>
 
-        <!-- 07. NTO Overdrive -->
+        <!-- 10. NTO Overdrive -->
         <article class="project-card" data-cat="ai">
           <div>
             <div class="proj-top mono">
-              <span class="proj-num">07</span>
+              <span class="proj-num">10</span>
               <span>Python · Desktop</span>
             </div>
             <h3 class="proj-title">NTO Overdrive — Simulador &amp; Bot</h3>
@@ -1311,12 +1405,12 @@
         </div>
 
         <div class="stack-col">
-          <h3>Front-end <span class="mono">02</span></h3>
+          <h3>Front-end &amp; Mobile <span class="mono">02</span></h3>
           <ul class="stack-items">
             <li><span>TypeScript &amp; JavaScript</span> <small class="mono">Tipagem estrita</small></li>
             <li><span>Next.js &amp; React</span> <small class="mono">SSR &amp; Client UI</small></li>
-            <li><span>Tailwind CSS</span> <small class="mono">Design systems</small></li>
-            <li><span>HTML5 &amp; CSS3</span> <small class="mono">Semântica &amp; Grid</small></li>
+            <li><span>Capacitor &amp; Swift (iOS)</span> <small class="mono">Apps nativos &amp; .ipa</small></li>
+            <li><span>Tailwind CSS &amp; HTML5</span> <small class="mono">Design systems</small></li>
           </ul>
         </div>
 
@@ -1326,7 +1420,7 @@
             <li><span>Ollama (Llama 3.1)</span> <small class="mono">LLMs offline</small></li>
             <li><span>Whisper &amp; ChromaDB</span> <small class="mono">Áudio &amp; RAG</small></li>
             <li><span>Vitest</span> <small class="mono">Testes unitários</small></li>
-            <li><span>Docker &amp; Git</span> <small class="mono">Containers &amp; VCS</small></li>
+            <li><span>Docker, Git &amp; Actions</span> <small class="mono">CI/CD &amp; Xcode IPA</small></li>
           </ul>
         </div>
       </div>
@@ -1584,6 +1678,9 @@
         { label: "Copiar e-mail (oteylon84@gmail.com)", hint: "clipboard", run: function () { document.getElementById("copy-mail-btn").click(); } },
         { label: "Abrir GitHub (teylonkkjk)", hint: "externo", run: function () { window.open("https://github.com/teylonkkjk", "_blank"); } },
         { label: "Abrir Vértice Finanças no GitHub", hint: "repo", run: function () { window.open("https://github.com/teylonkkjk/vertice-financas", "_blank"); } },
+        { label: "Abrir Ubuntu 26.04 Mobile no GitHub", hint: "repo", run: function () { window.open("https://github.com/teylonkkjk/ubuntu-mobile-ios", "_blank"); } },
+        { label: "Abrir NexoFin iOS no GitHub", hint: "repo", run: function () { window.open("https://github.com/teylonkkjk/nexofin-ios", "_blank"); } },
+        { label: "Abrir TechStore no GitHub", hint: "repo", run: function () { window.open("https://github.com/teylonkkjk/Tech-Store", "_blank"); } },
         { label: "Abrir LinkedIn", hint: "externo", run: function () { window.open("https://www.linkedin.com/in/teylonoliveira/", "_blank"); } }
       ];
 
