@@ -6,21 +6,21 @@
   <title>Teylon Oliveira — Desenvolvedor Full Stack &amp; Mobile iOS</title>
   <meta
     name="description"
-    content="Portfólio de Teylon Oliveira. Desenvolvimento Full Stack &amp; Mobile iOS com Python, Django, TypeScript, Next.js, React, Capacitor, Swift, PostgreSQL, SQLite e IA local."
+    content="Portfólio de Teylon Oliveira. Desenvolvimento Full Stack &amp; Mobile iOS com Python, FastAPI, Django, TypeScript, Next.js, React, Capacitor, Swift, PostgreSQL, Redis, Celery, Docker e IA local."
   />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://portifolio-teylonkkjk.vercel.app/" />
   <meta property="og:title" content="Teylon Oliveira — Full Stack &amp; Mobile iOS" />
   <meta
     property="og:description"
-    content="Python &amp; Django · TypeScript &amp; Next.js · React &amp; Swift iOS · Ollama &amp; n8n. 10 projetos, Case Studies e CV em PT/EN."
+    content="Python (FastAPI &amp; Django) · TypeScript &amp; Next.js · React &amp; Swift iOS · Redis, Celery &amp; Docker. 12 projetos, Case Studies e CV em PT/EN."
   />
   <meta property="og:image" content="https://portifolio-teylonkkjk.vercel.app/og-card.png" />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Teylon Oliveira — Full Stack &amp; Mobile iOS" />
   <meta
     name="twitter:description"
-    content="Python &amp; Django · TypeScript &amp; Next.js · React &amp; Swift iOS · Ollama &amp; n8n."
+    content="Python (FastAPI &amp; Django) · TypeScript &amp; Next.js · React &amp; Swift iOS · Redis, Celery &amp; Docker."
   />
   <meta name="twitter:image" content="https://portifolio-teylonkkjk.vercel.app/og-card.png" />
   <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
@@ -1419,7 +1419,7 @@
         <aside class="spec-sheet mono enter e3" aria-label="Resumo técnico">
           <div class="spec-row">
             <span class="spec-key" data-i18n="spec-backend-k">Back-end</span>
-            <span class="spec-val">Python · Django · DRF · Node.js</span>
+            <span class="spec-val">Python · FastAPI · Django · Node.js</span>
           </div>
           <div class="spec-row">
             <span class="spec-key" data-i18n-html="spec-front-k">Front &amp; iOS</span>
@@ -1427,7 +1427,7 @@
           </div>
           <div class="spec-row">
             <span class="spec-key" data-i18n="spec-db-k">Persistência</span>
-            <span class="spec-val">PostgreSQL · SQLite · Prisma ORM</span>
+            <span class="spec-val">PostgreSQL · Redis · SQLite · Prisma</span>
           </div>
           <div class="spec-row">
             <span class="spec-key" data-i18n-html="spec-ai-k">IA &amp; Dados</span>
@@ -1450,9 +1450,9 @@
         </div>
 
         <div class="filters mono" role="tablist" aria-label="Filtrar projetos">
-          <button type="button" class="filter-btn active" data-filter="all" data-i18n="filter-all">Todos (10)</button>
-          <button type="button" class="filter-btn" data-filter="mobile" data-i18n-html="filter-mobile">Mobile &amp; iOS (2)</button>
-          <button type="button" class="filter-btn" data-filter="web" data-i18n-html="filter-web">Web &amp; Back-end (5)</button>
+          <button type="button" class="filter-btn active" data-filter="all" data-i18n="filter-all">Todos (12)</button>
+          <button type="button" class="filter-btn" data-filter="mobile" data-i18n-html="filter-mobile">Mobile &amp; iOS (3)</button>
+          <button type="button" class="filter-btn" data-filter="web" data-i18n-html="filter-web">Web &amp; Back-end (6)</button>
           <button type="button" class="filter-btn" data-filter="ai" data-i18n-html="filter-ai">IA &amp; Automação (3)</button>
         </div>
       </div>
@@ -1465,6 +1465,7 @@
         <div class="flagship-tabs mono" role="tablist" aria-label="Alternar destaque principal">
           <button type="button" class="flagship-tab active" data-flagship="vertice">01.A · Vértice Finanças</button>
           <button type="button" class="flagship-tab" data-flagship="ubuntu">01.B · Ubuntu 26.04 Mobile iOS</button>
+          <button type="button" class="flagship-tab" data-flagship="vagapulse">01.C · VagaPulse (Python + Docker)</button>
         </div>
       </div>
 
@@ -1511,13 +1512,83 @@
         </div>
       </article>
 
-      <!-- 02 a 10. Grid simétrico de 3 colunas (3x3) -->
+      <!-- 02 a 12. Grid simétrico de 3 colunas -->
       <div class="projects-grid">
-        <!-- 02. Ubuntu 26.04 Mobile -->
-        <article class="project-card" data-cat="mobile" data-repo="ubuntu-mobile-ios">
+        <!-- 02. VagaPulse -->
+        <article class="project-card" data-cat="web" data-repo="vagapulse">
           <div>
             <div class="proj-top mono">
               <span class="proj-num">02</span>
+              <span>FastAPI · Celery · Next.js · Docker</span>
+            </div>
+            <h3 class="proj-title">VagaPulse — Job Tracker &amp; Match AI</h3>
+            <p class="proj-desc">
+              Plataforma full-stack em 5 containers Docker para gerenciar candidaturas em Kanban, extrair 90+ skills de currículos PDF e calcular aderência técnica e gaps com TF-IDF.
+            </p>
+            <button type="button" class="proj-details-btn mono" aria-expanded="false">
+              + detalhes técnicos
+            </button>
+            <div class="proj-drawer">
+              API REST em FastAPI + SQLAlchemy 2.0 + Alembic no PostgreSQL, recálculo assíncrono via Celery + Redis, parser PDF com <code>pypdf</code>, dashboard analítico em Next.js 15 + Recharts e suíte Pytest + CI.
+            </div>
+            <span class="proj-gh-meta mono" data-repo="vagapulse"></span>
+          </div>
+
+          <div class="proj-bottom">
+            <div class="tag-row mono">
+              <button type="button" class="tag tag-btn" data-tag="python">python</button>
+              <button type="button" class="tag tag-btn" data-tag="fastapi">fastapi</button>
+              <button type="button" class="tag tag-btn" data-tag="docker">docker</button>
+            </div>
+            <div class="proj-links-group">
+              <button type="button" class="repo-link mono" data-case="vagapulse" style="color:var(--accent);">case study</button>
+              <a href="https://github.com/teylonkkjk/vagapulse" target="_blank" rel="noreferrer" class="repo-link mono">
+                repo <span>↗</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 03. Cortex iOS -->
+        <article class="project-card" data-cat="mobile" data-repo="cortex-ios">
+          <div>
+            <div class="proj-top mono">
+              <span class="proj-num">03</span>
+              <span>React 19 · Capacitor · iOS</span>
+            </div>
+            <h3 class="proj-title">Cortex — Notion + Obsidian (iOS)</h3>
+            <p class="proj-desc">
+              Base de conhecimento offline-first para iPhone unindo editor de 11 blocos (<code>/</code>) e databases (Tabela, Kanban e Lista) com <code>[[Wikilinks]]</code>, backlinks e grafo interativo em Canvas.
+            </p>
+            <button type="button" class="proj-details-btn mono" aria-expanded="false">
+              + detalhes técnicos
+            </button>
+            <div class="proj-drawer">
+              Persistência em IndexedDB, 3 temas nativos (Obsidian Dark, Notion Light e OLED Black), Daily Notes, PIN local, importação <code>.md</code>, exportação de vault <code>.zip</code>, testes em Vitest e build <code>.ipa</code> para iOS.
+            </div>
+            <span class="proj-gh-meta mono" data-repo="cortex-ios"></span>
+          </div>
+
+          <div class="proj-bottom">
+            <div class="tag-row mono">
+              <button type="button" class="tag tag-btn" data-tag="react">react</button>
+              <button type="button" class="tag tag-btn" data-tag="typescript">typescript</button>
+              <button type="button" class="tag tag-btn" data-tag="capacitor">capacitor</button>
+            </div>
+            <div class="proj-links-group">
+              <button type="button" class="repo-link mono" data-case="cortex" style="color:var(--accent);">case study</button>
+              <a href="https://github.com/teylonkkjk/cortex-ios" target="_blank" rel="noreferrer" class="repo-link mono">
+                repo <span>↗</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 04. Ubuntu 26.04 Mobile -->
+        <article class="project-card" data-cat="mobile" data-repo="ubuntu-mobile-ios">
+          <div>
+            <div class="proj-top mono">
+              <span class="proj-num">04</span>
               <span>React · TypeScript · Swift</span>
             </div>
             <h3 class="proj-title">Ubuntu 26.04 Mobile — OS para iOS</h3>
@@ -1548,11 +1619,11 @@
           </div>
         </article>
 
-        <!-- 03. NexoFin iOS -->
+        <!-- 05. NexoFin iOS -->
         <article class="project-card" data-cat="mobile" data-repo="nexofin-ios">
           <div>
             <div class="proj-top mono">
-              <span class="proj-num">03</span>
+              <span class="proj-num">05</span>
               <span>React · Capacitor · iOS</span>
             </div>
             <h3 class="proj-title">NexoFin — Finanças Pessoais iOS</h3>
@@ -1583,11 +1654,11 @@
           </div>
         </article>
 
-        <!-- 04. TechStore -->
+        <!-- 06. TechStore -->
         <article class="project-card" data-cat="web" data-repo="Tech-Store">
           <div>
             <div class="proj-top mono">
-              <span class="proj-num">04</span>
+              <span class="proj-num">06</span>
               <span>React · Node.js · Express</span>
             </div>
             <h3 class="proj-title">TechStore — E-Commerce Full-Stack</h3>
@@ -1620,11 +1691,11 @@
           </div>
         </article>
 
-        <!-- 05. Taskflow -->
+        <!-- 07. Taskflow -->
         <article class="project-card" data-cat="web" data-repo="Gestao_Task_Setores">
           <div>
             <div class="proj-top mono">
-              <span class="proj-num">05</span>
+              <span class="proj-num">07</span>
               <span>Django · PostgreSQL</span>
             </div>
             <h3 class="proj-title">Taskflow — Gestão Multi-Setor</h3>
@@ -1652,11 +1723,11 @@
           </div>
         </article>
 
-        <!-- 06. TT-ANABOLIC -->
+        <!-- 08. TT-ANABOLIC -->
         <article class="project-card" data-cat="web" data-repo="TT-ANABOLIC">
           <div>
             <div class="proj-top mono">
-              <span class="proj-num">06</span>
+              <span class="proj-num">08</span>
               <span>Django · SQLite</span>
             </div>
             <h3 class="proj-title">TT-ANABOLIC — E-Commerce</h3>
@@ -1684,11 +1755,11 @@
           </div>
         </article>
 
-        <!-- 07. OSTREMBOLONO -->
+        <!-- 09. OSTREMBOLONO -->
         <article class="project-card" data-cat="web" data-repo="ostrembolono">
           <div>
             <div class="proj-top mono">
-              <span class="proj-num">07</span>
+              <span class="proj-num">09</span>
               <span>React · Vite</span>
             </div>
             <h3 class="proj-title">OSTREMBOLONO — Atlas Fitness</h3>
@@ -1716,11 +1787,11 @@
           </div>
         </article>
 
-        <!-- 08. Terça Feira -->
+        <!-- 10. Terça Feira -->
         <article class="project-card" data-cat="ai" data-repo="terca-feira">
           <div>
             <div class="proj-top mono">
-              <span class="proj-num">08</span>
+              <span class="proj-num">10</span>
               <span>Python · IA Offline</span>
             </div>
             <h3 class="proj-title">Terça Feira — Assistente de Voz</h3>
@@ -1748,11 +1819,11 @@
           </div>
         </article>
 
-        <!-- 09. CHAT-BOT-LOCAL -->
+        <!-- 11. CHAT-BOT-LOCAL -->
         <article class="project-card" data-cat="ai" data-repo="CHAT-BOT-LOCAL">
           <div>
             <div class="proj-top mono">
-              <span class="proj-num">09</span>
+              <span class="proj-num">11</span>
               <span>Django · Ollama</span>
             </div>
             <h3 class="proj-title">Chatbot Local — Streaming LLM</h3>
@@ -1780,11 +1851,11 @@
           </div>
         </article>
 
-        <!-- 10. NTO Overdrive -->
+        <!-- 12. NTO Overdrive -->
         <article class="project-card" data-cat="ai" data-repo="nto-overdrive-bot">
           <div>
             <div class="proj-top mono">
-              <span class="proj-num">10</span>
+              <span class="proj-num">12</span>
               <span>Python · Desktop</span>
             </div>
             <h3 class="proj-title">NTO Overdrive — Simulador &amp; Bot</h3>
@@ -1828,10 +1899,10 @@
         <div class="stack-col">
           <h3 data-i18n-html="stack-c1">Back-end &amp; Dados <span class="mono">01</span></h3>
           <ul class="stack-items">
-            <li><span>Python &amp; Django / DRF</span> <small class="mono">APIs &amp; ORM</small></li>
+            <li><span>Python · FastAPI · Django</span> <small class="mono">APIs &amp; Celery</small></li>
             <li><span>Node.js &amp; Next.js APIs</span> <small class="mono">Route Handlers</small></li>
-            <li><span>PostgreSQL &amp; SQLite</span> <small class="mono">SQL relacional</small></li>
-            <li><span>Prisma ORM &amp; Zod</span> <small class="mono">Schema &amp; validação</small></li>
+            <li><span>PostgreSQL · Redis · SQLite</span> <small class="mono">SQL &amp; Filas</small></li>
+            <li><span>SQLAlchemy · Alembic · Prisma</span> <small class="mono">ORM &amp; Migrations</small></li>
           </ul>
         </div>
 
@@ -1850,8 +1921,8 @@
           <ul class="stack-items">
             <li><span>Ollama (Llama 3.1)</span> <small class="mono">LLMs offline</small></li>
             <li><span>Whisper &amp; ChromaDB</span> <small class="mono">Áudio &amp; RAG</small></li>
-            <li><span>Vitest</span> <small class="mono">Testes unitários</small></li>
-            <li><span>Docker, Git &amp; Actions</span> <small class="mono">CI/CD &amp; Xcode IPA</small></li>
+            <li><span>Pytest &amp; Vitest</span> <small class="mono">Testes automatizados</small></li>
+            <li><span>Docker Compose &amp; Actions</span> <small class="mono">CI/CD &amp; Xcode IPA</small></li>
           </ul>
         </div>
       </div>

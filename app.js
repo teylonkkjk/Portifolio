@@ -27,6 +27,37 @@
 
   function renderMockup(id) {
     var en = currentLang === "en";
+    if (id === "vagapulse") {
+      return (
+        '<div class="mockup-frame" aria-label="VagaPulse Architecture">' +
+          '<div class="mk-top"><span>vagapulse · 5 containers</span><span class="mk-dot">FastAPI · Celery</span></div>' +
+          '<div class="mk-stat-row">' +
+            '<div class="mk-stat"><small>' + (en ? 'MATCH ENGINE' : 'MOTOR DE MATCH') + '</small><strong>75% Skills · 25% TF-IDF</strong></div>' +
+            '<div class="mk-stat"><small>' + (en ? 'ASYNC QUEUE' : 'FILA ASSÍNCRONA') + '</small><strong>Celery + Redis</strong></div>' +
+          '</div>' +
+          '<div class="mk-rows">' +
+            '<div class="mk-row"><span>' + (en ? 'PDF parser · 90+ tech skills' : 'Parser PDF · 90+ skills técnicas') + '</span><span class="mk-row-badge">pypdf</span></div>' +
+            '<div class="mk-row"><span>' + (en ? 'PostgreSQL + Alembic migrations' : 'PostgreSQL + migrations Alembic') + '</span><span class="mk-row-badge">ok</span></div>' +
+            '<div class="mk-row"><span>Next.js 15 Kanban · Recharts · Pytest</span><span class="mk-row-badge">7/7</span></div>' +
+          '</div>' +
+        '</div>'
+      );
+    }
+    if (id === "cortex") {
+      return (
+        '<div class="mockup-frame mockup-phone" aria-label="Cortex iOS Preview">' +
+          '<div class="mk-top"><span>Cortex iOS · Offline</span><span class="mk-dot">Notion + Obsidian</span></div>' +
+          '<div class="mk-stat-row">' +
+            '<div class="mk-stat"><small>' + (en ? 'EDITOR' : 'EDITOR') + '</small><strong>' + (en ? '11 Slash Blocks' : '11 Blocos (/)') + '</strong></div>' +
+            '<div class="mk-stat"><small>' + (en ? 'KNOWLEDGE' : 'CONHECIMENTO') + '</small><strong>[[Wikilinks]] + Graph</strong></div>' +
+          '</div>' +
+          '<div class="mk-rows">' +
+            '<div class="mk-row"><span>' + (en ? 'Table · Kanban · List DBs' : 'Databases Tabela · Kanban · Lista') + '</span><span class="mk-row-badge">sync</span></div>' +
+            '<div class="mk-row"><span>' + (en ? 'IndexedDB + .zip MD vault' : 'IndexedDB + export .zip/.md') + '</span><span class="mk-row-badge">PIN</span></div>' +
+          '</div>' +
+        '</div>'
+      );
+    }
     if (id === "ubuntu") {
       return (
         '<div class="mockup-frame mockup-phone" aria-label="Ubuntu Mobile iOS Preview">' +
@@ -135,6 +166,36 @@
         repoLabel: "github.com/teylonkkjk/ubuntu-mobile-ios",
         caseId: "ubuntu"
       }
+    },
+    vagapulse: {
+      pt: {
+        badge: "01.C · PROJETO PRINCIPAL PYTHON + DOCKER",
+        title: "VagaPulse — Job Tracker & Analisador de Currículo",
+        desc: "Plataforma full-stack conteinerizada em 5 serviços Docker (PostgreSQL, Redis, FastAPI, Celery Worker e Next.js 15) para gerenciar candidaturas em Kanban, extrair habilidades técnicas de currículos em PDF e calcular aderência (Match Score) e gaps por vaga.",
+        arch: [
+          "<strong>Motor de Matching &amp; PDF:</strong> extração via <code>pypdf</code> com catálogo de 90+ skills e cálculo ponderado (75% cobertura técnica + 25% similaridade TF-IDF).",
+          "<strong>Filas Assíncronas:</strong> recálculo automático de vagas via <code>Celery + Redis</code> ao ativar novo currículo, com fallback <code>CELERY_ALWAYS_EAGER</code>.",
+          "<strong>Arquitetura &amp; CI:</strong> FastAPI + SQLAlchemy 2.0 + Alembic + Pytest, integrados a painel Next.js 15 + Recharts e GitHub Actions."
+        ],
+        tags: ["python", "fastapi", "docker", "nextjs", "postgresql"],
+        repoUrl: "https://github.com/teylonkkjk/vagapulse",
+        repoLabel: "github.com/teylonkkjk/vagapulse",
+        caseId: "vagapulse"
+      },
+      en: {
+        badge: "01.C · FLAGSHIP PYTHON + DOCKER PROJECT",
+        title: "VagaPulse — Job Tracker & Resume Match Analyzer",
+        desc: "5-container Docker full-stack platform (PostgreSQL, Redis, FastAPI, Celery Worker, and Next.js 15) to manage applications on a Kanban board, parse PDF resumes for 90+ tech skills, and compute job compatibility scores and missing skill gaps.",
+        arch: [
+          "<strong>Matching Engine &amp; PDF:</strong> <code>pypdf</code> text extraction with 90+ tech skill taxonomy and weighted scoring (75% skill overlap + 25% TF-IDF cosine).",
+          "<strong>Async Task Queues:</strong> automatic batch recalculation via <code>Celery + Redis</code> whenever a resume is activated, with local eager fallback.",
+          "<strong>Architecture &amp; CI:</strong> FastAPI + SQLAlchemy 2.0 + Alembic + Pytest paired with Next.js 15 + Recharts analytics and GitHub Actions."
+        ],
+        tags: ["python", "fastapi", "docker", "nextjs", "postgresql"],
+        repoUrl: "https://github.com/teylonkkjk/vagapulse",
+        repoLabel: "github.com/teylonkkjk/vagapulse",
+        caseId: "vagapulse"
+      }
     }
   };
 
@@ -222,6 +283,62 @@
         ],
         impact: "Runs 100% offline on iPhone with full JSON backup/restore and zero external tracking."
       }
+    },
+    vagapulse: {
+      repo: "https://github.com/teylonkkjk/vagapulse",
+      mockup: "vagapulse",
+      pt: {
+        kicker: "CASE STUDY 04 · FULL STACK PYTHON + DOCKER",
+        title: "VagaPulse — Job Tracker & Analisador de Currículo",
+        problem: "Candidatos acompanham vagas em planilhas soltas e enviam o mesmo currículo sem saber quais tecnologias faltam ou qual é a aderência real da candidatura.",
+        architecture: "Monorepo conteinerizado com Docker Compose (PostgreSQL 16, Redis 7, API FastAPI, Celery Worker e Next.js 15 standalone) com migrations Alembic e autenticação JWT via bcrypt.",
+        decisions: [
+          "Motor determinístico híbrido (75% cobertura de skills com suporte a aliases como C#, .NET e k8s + 25% cosseno TF-IDF em Python puro).",
+          "Recálculo automático em background via Celery + Redis sempre que o usuário envia ou troca o currículo ativo.",
+          "Dashboard analítico em Recharts cruzando funil de etapas com as tecnologias mais cobradas vs. gaps."
+        ],
+        impact: "Stack completa rodando em 5 containers saudáveis, 7/7 testes no Pytest, smoke test HTTP e build Next.js validados."
+      },
+      en: {
+        kicker: "CASE STUDY 04 · FULL STACK PYTHON + DOCKER",
+        title: "VagaPulse — Job Tracker & Resume Match Analyzer",
+        problem: "Job seekers track applications in fragmented spreadsheets and submit generic resumes without knowing their technical match rate or skill gaps.",
+        architecture: "Multi-container Docker Compose stack (PostgreSQL 16, Redis 7, FastAPI API, Celery Worker, and Next.js 15 standalone) with Alembic migrations and bcrypt/JWT auth.",
+        decisions: [
+          "Deterministic hybrid scoring engine (75% alias-aware skill coverage + 25% pure-Python TF-IDF cosine similarity).",
+          "Background match recalculation via Celery + Redis whenever a new PDF/text resume is activated.",
+          "Recharts analytics dashboard surfacing application funnel conversion and top missing market skills."
+        ],
+        impact: "Full 5-container stack verified end-to-end with 7/7 passing Pytest tests and clean Next.js production build."
+      }
+    },
+    cortex: {
+      repo: "https://github.com/teylonkkjk/cortex-ios",
+      mockup: "cortex",
+      pt: {
+        kicker: "CASE STUDY 05 · KNOWLEDGE BASE iOS OFFLINE",
+        title: "Cortex — Híbrido Notion + Obsidian para iPhone",
+        problem: "Ferramentas de notas obrigam escolher entre a estruturação em blocos/databases do Notion ou o grafo de conhecimento e portabilidade Markdown do Obsidian.",
+        architecture: "Aplicativo offline-first em React 19 + TypeScript + Capacitor 8 com reducer modular de vault, parser Markdown bidirecional, IndexedDB e empacotamento iOS (.ipa).",
+        decisions: [
+          "Editor de 11 tipos de bloco com menu `/` e alternância ao vivo entre Blocks e Markdown puro.",
+          "Grafo interativo em Canvas HTML5 com zoom/pan a partir de `[[Wikilinks]]`, `#tags` e backlinks automáticos.",
+          "Databases multi-visão (Tabela, Kanban e Lista), Daily Notes, 3 temas (Obsidian/Notion/OLED) e exportação .zip/.md."
+        ],
+        impact: "Suíte Vitest validando parser, grafo e vault reducer, além de build `.ipa` pronto para iPhone."
+      },
+      en: {
+        kicker: "CASE STUDY 05 · OFFLINE iOS KNOWLEDGE BASE",
+        title: "Cortex — Notion + Obsidian Hybrid for iPhone",
+        problem: "Note-taking apps force users to choose between Notion's structured blocks/databases or Obsidian's bidirectional links, knowledge graph, and portable Markdown vaults.",
+        architecture: "Offline-first React 19 + TypeScript + Capacitor 8 iOS application with modular vault reducer, bidirectional Markdown parser, IndexedDB persistence, and `.ipa` packaging.",
+        decisions: [
+          "11-block slash-command editor (`/`) with live lossless toggle between rich Blocks and raw Markdown.",
+          "HTML5 Canvas force-directed knowledge graph driven by `[[Wikilinks]]`, `#tags`, and backlinks.",
+          "Table/Kanban/List databases, Daily Notes calendar, 3 native themes (Obsidian/Notion/OLED), PIN lock, and `.zip` vault export."
+        ],
+        impact: "Automated Vitest coverage across Markdown, tree, and vault reducers with offline iPhone `.ipa` delivery."
+      }
     }
   };
 
@@ -247,9 +364,9 @@
       "spec-gh-k": "GitHub",
       "proj-kicker": "01 // Portfólio",
       "proj-title": "Sistemas construídos e publicados",
-      "filter-all": "Todos (10)",
-      "filter-mobile": "Mobile &amp; iOS (2)",
-      "filter-web": "Web &amp; Back-end (5)",
+      "filter-all": "Todos (12)",
+      "filter-mobile": "Mobile &amp; iOS (3)",
+      "filter-web": "Web &amp; Back-end (6)",
       "filter-ai": "IA &amp; Automação (3)",
       "search-ph": "Filtrar por nome, stack ou clique em qualquer tag...",
       "aside-eng": "Decisões de Engenharia",
@@ -315,9 +432,9 @@
       "spec-gh-k": "GitHub",
       "proj-kicker": "01 // Portfolio",
       "proj-title": "Systems built and shipped",
-      "filter-all": "All (10)",
-      "filter-mobile": "Mobile &amp; iOS (2)",
-      "filter-web": "Web &amp; Back-end (5)",
+      "filter-all": "All (12)",
+      "filter-mobile": "Mobile &amp; iOS (3)",
+      "filter-web": "Web &amp; Back-end (6)",
       "filter-ai": "AI &amp; Automation (3)",
       "search-ph": "Filter by name, stack or click any tag pill...",
       "aside-eng": "Engineering Decisions",
@@ -365,6 +482,16 @@
   };
 
   var CARDS_EN = {
+    "vagapulse": {
+      title: "VagaPulse — Job Tracker &amp; Match AI",
+      desc: "5-container Docker full-stack platform to manage job applications in Kanban, extract 90+ skills from PDF resumes, and compute technical match scores &amp; gaps with TF-IDF.",
+      drawer: "FastAPI + SQLAlchemy 2.0 + Alembic on PostgreSQL, async recalculation via Celery + Redis, <code>pypdf</code> parser, Next.js 15 + Recharts analytics dashboard, and Pytest + GitHub Actions CI."
+    },
+    "cortex-ios": {
+      title: "Cortex — Notion + Obsidian (iOS)",
+      desc: "Offline-first knowledge base for iPhone combining an 11-block slash editor (<code>/</code>) and databases (Table, Kanban, List) with <code>[[Wikilinks]]</code>, backlinks, and an interactive Canvas graph.",
+      drawer: "IndexedDB persistence, 3 native themes (Obsidian Dark, Notion Light, OLED Black), Daily Notes, local PIN lock, <code>.md</code> import, <code>.zip</code> vault export, Vitest tests, and iOS <code>.ipa</code> build."
+    },
     "ubuntu-mobile-ios": {
       title: "Ubuntu 26.04 Mobile — iOS OS",
       desc: "Self-contained fullscreen Linux desktop environment for iPhone with IndexedDB VFS, Terminal/Python/JS/SQL/Git/Docker engines, native Swift Pro Browser, AES-256 Vault, and 39 built-in apps.",
@@ -737,13 +864,13 @@
           "  _   _     OS: Portfolio Ubuntu Edition\n" +
           " (o_o)    Host: portifolio-teylonkkjk.vercel.app\n" +
           " // \\\\    Stack: Python · Django · Next.js · Swift\n" +
-          " V_/_     Repos: 10 featured projects (Web, iOS, AI)\n" +
+          " V_/_     Repos: 12 featured projects (Web, iOS, AI)\n" +
           "          CVs: PT-BR & EN PDFs ready" +
           "</pre>");
       } else if (low === "ls" || low === "projects" || low === "ls projetos") {
-        println("01. Vértice Finanças (Next.js, Prisma, RTC API)<br>02. Ubuntu 26.04 Mobile (React 19, Capacitor, Swift iOS)<br>03. NexoFin iOS (React, Capacitor, Offline)<br>04. TechStore (React, Node.js, Express)<br>05. Taskflow (Django, PostgreSQL)<br>06-10. TT-ANABOLIC, OSTREMBOLONO, Terça Feira, Chatbot Local, NTO Overdrive");
+        println("01. Vértice Finanças (Next.js, Prisma, RTC API)<br>02. VagaPulse (FastAPI, Celery, Redis, Next.js, Docker)<br>03. Cortex iOS (React 19, Capacitor, Notion+Obsidian)<br>04. Ubuntu 26.04 Mobile (React 19, Capacitor, Swift iOS)<br>05. NexoFin iOS (React, Capacitor, Offline)<br>06-12. TechStore, Taskflow, TT-ANABOLIC, OSTREMBOLONO, Terça Feira, Chatbot Local, NTO Overdrive");
       } else if (low === "skills") {
-        println("Back-end: Python, Django/DRF, Node.js, Express, PostgreSQL, SQLite, Prisma<br>Front &amp; iOS: TypeScript, Next.js, React, Capacitor, Swift<br>AI &amp; DevOps: n8n, Ollama, Whisper, ChromaDB, Vitest, Docker, GitHub Actions");
+        println("Back-end: Python, FastAPI, Django/DRF, Celery, Node.js, PostgreSQL, Redis, SQLite, Prisma<br>Front &amp; iOS: TypeScript, Next.js, React, Capacitor, Swift<br>AI &amp; DevOps: n8n, Ollama, Whisper, ChromaDB, Pytest, Vitest, Docker, GitHub Actions");
       } else if (low === "now") {
         println(currentLang === "en"
           ? "Focus: Native iOS apps via Capacitor+Swift, offline AI tool-calling workflows, and CS degree."
@@ -812,8 +939,8 @@
 
   function copyRecruiterSummary(btn) {
     var text = currentLang === "en"
-      ? "Teylon Carvalho Oliveira — Full Stack & Mobile iOS Developer\nStack: Python, Django/DRF, TypeScript, Next.js, React, Capacitor/Swift (iOS), PostgreSQL, Prisma, Docker, Ollama/n8n.\nPortfolio: https://portifolio-teylonkkjk.vercel.app\nCV (EN): https://portifolio-teylonkkjk.vercel.app/cv/Teylon-Oliveira-CV-EN.pdf\nGitHub: https://github.com/teylonkkjk | LinkedIn: https://www.linkedin.com/in/teylonoliveira/ | Email: oteylon84@gmail.com"
-      : "Teylon Carvalho Oliveira — Desenvolvedor Full Stack & Mobile iOS\nStack: Python, Django/DRF, TypeScript, Next.js, React, Capacitor/Swift (iOS), PostgreSQL, Prisma, Docker, Ollama/n8n.\nPortfólio: https://portifolio-teylonkkjk.vercel.app\nCV (PT): https://portifolio-teylonkkjk.vercel.app/cv/Teylon-Oliveira-CV-PT.pdf\nGitHub: https://github.com/teylonkkjk | LinkedIn: https://www.linkedin.com/in/teylonoliveira/ | E-mail: oteylon84@gmail.com";
+      ? "Teylon Carvalho Oliveira — Full Stack & Mobile iOS Developer\nStack: Python (FastAPI & Django), Celery, Redis, TypeScript, Next.js, React, Capacitor/Swift (iOS), PostgreSQL, Prisma, Docker, Ollama/n8n.\nPortfolio: https://portifolio-teylonkkjk.vercel.app\nCV (EN): https://portifolio-teylonkkjk.vercel.app/cv/Teylon-Oliveira-CV-EN.pdf\nGitHub: https://github.com/teylonkkjk | LinkedIn: https://www.linkedin.com/in/teylonoliveira/ | Email: oteylon84@gmail.com"
+      : "Teylon Carvalho Oliveira — Desenvolvedor Full Stack & Mobile iOS\nStack: Python (FastAPI & Django), Celery, Redis, TypeScript, Next.js, React, Capacitor/Swift (iOS), PostgreSQL, Prisma, Docker, Ollama/n8n.\nPortfólio: https://portifolio-teylonkkjk.vercel.app\nCV (PT): https://portifolio-teylonkkjk.vercel.app/cv/Teylon-Oliveira-CV-PT.pdf\nGitHub: https://github.com/teylonkkjk | LinkedIn: https://www.linkedin.com/in/teylonoliveira/ | E-mail: oteylon84@gmail.com";
     if (navigator.clipboard) navigator.clipboard.writeText(text);
     if (btn) {
       var orig = btn.textContent;
@@ -985,6 +1112,8 @@
         { label: en ? "Download Resume PDF (English)" : "Baixar Currículo PDF (Português)", hint: "pdf", run: function () { window.open(en ? CV_EN_URL : CV_PT_URL, "_blank"); } },
         { label: en ? "Download Resume PDF (Portuguese)" : "Baixar Currículo PDF (Inglês)", hint: "pdf", run: function () { window.open(en ? CV_PT_URL : CV_EN_URL, "_blank"); } },
         { label: en ? "Case Study: Vértice Finanças" : "Case Study: Vértice Finanças", hint: "case", run: function () { openCaseStudy("vertice"); } },
+        { label: en ? "Case Study: VagaPulse (Python + Docker)" : "Case Study: VagaPulse (Python + Docker)", hint: "case", run: function () { openCaseStudy("vagapulse"); } },
+        { label: en ? "Case Study: Cortex iOS (Notion + Obsidian)" : "Case Study: Cortex iOS (Notion + Obsidian)", hint: "case", run: function () { openCaseStudy("cortex"); } },
         { label: en ? "Case Study: Ubuntu 26.04 Mobile iOS" : "Case Study: Ubuntu 26.04 Mobile iOS", hint: "case", run: function () { openCaseStudy("ubuntu"); } },
         { label: en ? "Case Study: NexoFin iOS" : "Case Study: NexoFin iOS", hint: "case", run: function () { openCaseStudy("nexofin"); } },
         { label: en ? "Copy recruiter summary" : "Copiar resumo p/ recrutador", hint: "clipboard", run: function () { copyRecruiterSummary(document.getElementById("copy-recruiter-btn")); } },
@@ -997,6 +1126,8 @@
         { label: en ? "Copy e-mail (" + EMAIL + ")" : "Copiar e-mail (" + EMAIL + ")", hint: "clipboard", run: function () { document.getElementById("copy-mail-btn").click(); } },
         { label: "GitHub (teylonkkjk)", hint: "externo", run: function () { window.open("https://github.com/teylonkkjk", "_blank"); } },
         { label: "Vértice Finanças (GitHub)", hint: "repo", run: function () { window.open("https://github.com/teylonkkjk/vertice-financas", "_blank"); } },
+        { label: "VagaPulse (GitHub)", hint: "repo", run: function () { window.open("https://github.com/teylonkkjk/vagapulse", "_blank"); } },
+        { label: "Cortex iOS (GitHub)", hint: "repo", run: function () { window.open("https://github.com/teylonkkjk/cortex-ios", "_blank"); } },
         { label: "Ubuntu 26.04 Mobile (GitHub)", hint: "repo", run: function () { window.open("https://github.com/teylonkkjk/ubuntu-mobile-ios", "_blank"); } },
         { label: "NexoFin iOS (GitHub)", hint: "repo", run: function () { window.open("https://github.com/teylonkkjk/nexofin-ios", "_blank"); } },
         { label: "TechStore (GitHub)", hint: "repo", run: function () { window.open("https://github.com/teylonkkjk/Tech-Store", "_blank"); } },
