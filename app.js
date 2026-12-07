@@ -862,7 +862,7 @@
       } else if (low === "neofetch") {
         println("<pre class='term-pre'>" +
           "  _   _     OS: Portfolio Ubuntu Edition\n" +
-          " (o_o)    Host: portifolio-teylonkkjk.vercel.app\n" +
+          " (o_o)    Host: portifolio-sigma-khaki.vercel.app\n" +
           " // \\\\    Stack: Python · Django · Next.js · Swift\n" +
           " V_/_     Repos: 12 featured projects (Web, iOS, AI)\n" +
           "          CVs: PT-BR & EN PDFs ready" +
@@ -939,8 +939,8 @@
 
   function copyRecruiterSummary(btn) {
     var text = currentLang === "en"
-      ? "Teylon Carvalho Oliveira — Full Stack & Mobile iOS Developer\nStack: Python (FastAPI & Django), Celery, Redis, TypeScript, Next.js, React, Capacitor/Swift (iOS), PostgreSQL, Prisma, Docker, Ollama/n8n.\nPortfolio: https://portifolio-teylonkkjk.vercel.app\nCV (EN): https://portifolio-teylonkkjk.vercel.app/cv/Teylon-Oliveira-CV-EN.pdf\nGitHub: https://github.com/teylonkkjk | LinkedIn: https://www.linkedin.com/in/teylonoliveira/ | Email: oteylon84@gmail.com"
-      : "Teylon Carvalho Oliveira — Desenvolvedor Full Stack & Mobile iOS\nStack: Python (FastAPI & Django), Celery, Redis, TypeScript, Next.js, React, Capacitor/Swift (iOS), PostgreSQL, Prisma, Docker, Ollama/n8n.\nPortfólio: https://portifolio-teylonkkjk.vercel.app\nCV (PT): https://portifolio-teylonkkjk.vercel.app/cv/Teylon-Oliveira-CV-PT.pdf\nGitHub: https://github.com/teylonkkjk | LinkedIn: https://www.linkedin.com/in/teylonoliveira/ | E-mail: oteylon84@gmail.com";
+      ? "Teylon Carvalho Oliveira — Full Stack & Mobile iOS Developer\nStack: Python (FastAPI & Django), Celery, Redis, TypeScript, Next.js, React, Capacitor/Swift (iOS), PostgreSQL, Prisma, Docker, Ollama/n8n.\nPortfolio: https://portifolio-sigma-khaki.vercel.app\nCV (EN): https://portifolio-sigma-khaki.vercel.app/cv/Teylon-Oliveira-CV-EN.pdf\nGitHub: https://github.com/teylonkkjk | LinkedIn: https://www.linkedin.com/in/teylonoliveira/ | Email: oteylon84@gmail.com"
+      : "Teylon Carvalho Oliveira — Desenvolvedor Full Stack & Mobile iOS\nStack: Python (FastAPI & Django), Celery, Redis, TypeScript, Next.js, React, Capacitor/Swift (iOS), PostgreSQL, Prisma, Docker, Ollama/n8n.\nPortfólio: https://portifolio-sigma-khaki.vercel.app\nCV (PT): https://portifolio-sigma-khaki.vercel.app/cv/Teylon-Oliveira-CV-PT.pdf\nGitHub: https://github.com/teylonkkjk | LinkedIn: https://www.linkedin.com/in/teylonoliveira/ | E-mail: oteylon84@gmail.com";
     if (navigator.clipboard) navigator.clipboard.writeText(text);
     if (btn) {
       var orig = btn.textContent;
